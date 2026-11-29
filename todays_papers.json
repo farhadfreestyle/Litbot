@@ -1,0 +1,22 @@
+{
+    "papers": [
+        {
+            "title": "Colon-targeted multivitamin supplementation enhances working memory-related fMRI responses in older adults: a randomized, placebo-controlled trial.",
+            "link": "https://www.semanticscholar.org/paper/79b74c85cbede0317890bf7fce003077fe181d61",
+            "relevance_score": 8,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "This human RCT measures n-back working memory performance and working-memory-related fMRI responses in dlPFC and hippocampus in older adults, providing neural findings relevant to cognitive aging and executive function.",
+            "date_fetched": "2026-11-29 11:28:39"
+        },
+        {
+            "title": "CASPR2 Antibody-Associated Neurological Disorders: Clinical Spectrum and Outcomes From a Pooled Analysis.",
+            "link": "https://www.semanticscholar.org/paper/c98417f112c7cbeb892053b0871086772222240a",
+            "relevance_score": 1,
+            "matched_area": "None",
+            "filtered": false,
+            "reason": "The title indicates a pooled clinical analysis of CASPR2 antibody-associated neurological disorders, with no explicit focus on executive function, cognitive modelling, or digital cognitive assessment.",
+            "date_fetched": "2026-11-29 11:28:39"
+        }
+    ]
+}
