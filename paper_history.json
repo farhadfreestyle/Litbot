@@ -12925,6 +12925,51 @@
             "filtered": false,
             "reason": "The review is relevant to EEG biomarkers for MCI and Alzheimer\u2019s disease, but it is resting-state and not specifically focused on executive-function tasks, eye tracking, or computational modelling.",
             "date_fetched": "2026-11-29 18:56:53"
+        },
+        {
+            "title": "GLANCE-LT: Human Planning-Aware Modelling for Long-Term Pedestrian Crossing Prediction",
+            "link": "https://arxiv.org/abs/2611.37512v1",
+            "relevance_score": 5,
+            "matched_area": "Area 1",
+            "filtered": false,
+            "reason": "It models human pedestrian intentions and future plans, but its core contribution is autonomous-driving crossing prediction rather than a cognitive process model of executive planning.",
+            "date_fetched": "2026-11-30 12:55:36"
+        },
+        {
+            "title": "Benchmarking EEG Foundation Models for Decoding Alzheimer's Disease-Relevant Neural Dynamics",
+            "link": "https://arxiv.org/abs/2611.36759v1",
+            "relevance_score": 9,
+            "matched_area": "Area 3",
+            "filtered": false,
+            "reason": "It directly evaluates EEG-based models for Alzheimer's detection and AD-relevant executive function, attention, and working-memory task dynamics in unseen human subjects.",
+            "date_fetched": "2026-11-30 12:55:36"
+        },
+        {
+            "title": "Gray-white matter coactivation patterns, cortical receptor correspondence and cross-tissue coordination in major depression",
+            "link": "https://www.semanticscholar.org/paper/3cf2fc0bfea4fe38943928248a60771276f97637",
+            "relevance_score": 0,
+            "matched_area": "None",
+            "filtered": false,
+            "reason": "The title indicates a depression neuroimaging study without an evident focus on planning, working memory, attention, cognitive control, or cognitive impairment assessment.",
+            "date_fetched": "2026-11-30 12:55:36"
+        },
+        {
+            "title": "Delirium Electroencephalography and Phenotyping with Endpoints (DEPEND) study: protocol for a longitudinal observational cohort study of hospitalised patients",
+            "link": "https://www.semanticscholar.org/paper/a15de726665a0e9201b360f3f943d78f1dbc9832",
+            "relevance_score": 8,
+            "matched_area": "Area 3",
+            "filtered": false,
+            "reason": "It is a clinical multimodal digital-biomarker protocol using portable EEG, cognitive and behavioural assessments, and machine learning to classify and grade delirium involving attention and cognition.",
+            "date_fetched": "2026-11-30 12:55:36"
+        },
+        {
+            "title": "Automatic Speech Recognition Error Patterns for Differentiating Clinically Diagnosed Dementia, Parkinson Disease, and Healthy Aging: Cross-Sectional Association Study",
+            "link": "https://www.semanticscholar.org/paper/9e1120e83b6f9a7e0306608bcde479433ca6c7cc",
+            "relevance_score": 4,
+            "matched_area": "Area 3",
+            "filtered": false,
+            "reason": "It studies speech-derived digital biomarkers for dementia, Parkinson disease, and cognitive screening scores, but it has little direct connection to executive-function modelling or EEG/eye-tracking assessment.",
+            "date_fetched": "2026-11-30 12:55:36"
         }
     ]
 }
