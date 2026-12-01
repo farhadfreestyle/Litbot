@@ -12970,6 +12970,141 @@
             "filtered": false,
             "reason": "It studies speech-derived digital biomarkers for dementia, Parkinson disease, and cognitive screening scores, but it has little direct connection to executive-function modelling or EEG/eye-tracking assessment.",
             "date_fetched": "2026-11-30 12:55:36"
+        },
+        {
+            "title": "Real-time Detection of Blast Overpressure Effects on Human Brain Function Using Portable Electroencephalography",
+            "link": "https://www.semanticscholar.org/paper/91c28dc6d2e0486d52060b3e134fc1fc5da8b78e",
+            "relevance_score": 2,
+            "matched_area": "Area 3",
+            "filtered": false,
+            "reason": "Portable EEG detection of blast-related brain-function changes is relevant to neurological monitoring but has no explicit executive-function or cognitive-modelling focus.",
+            "date_fetched": "2026-12-01 20:24:15"
+        },
+        {
+            "title": "Region and frequency specific cortical recovery from sleep inertia following a deep NREM afternoon nap",
+            "link": "https://www.semanticscholar.org/paper/269b9cf63e45351707c5b871a184e495d74e86e5",
+            "relevance_score": 3,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "Sleep inertia and frequency-specific cortical recovery may relate to attention and cognitive control, but executive function is not the central topic from the available information.",
+            "date_fetched": "2026-12-01 20:24:15"
+        },
+        {
+            "title": "Endogenous vasoactive intestinal peptide in the medial prefrontal cortex modulates methamphetamine-induced behavioral alterations in association with PKA-CREB-BDNF signaling.",
+            "link": "https://www.semanticscholar.org/paper/8b433612651b64c1fc27b97df41b32745f796acd",
+            "relevance_score": 3,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The paper concerns medial prefrontal mechanisms of drug-induced behavioral alteration, which is only indirectly relevant to executive-control neuroscience.",
+            "date_fetched": "2026-12-01 20:24:15"
+        },
+        {
+            "title": "Differential recruitment of default mode and executive regions during negative and neutral emotional cueing.",
+            "link": "https://www.semanticscholar.org/paper/b308ff6a4152c85a96b11a7c2dc1daa8168400e6",
+            "relevance_score": 8,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "This fMRI study directly examines top-down attentional control, cue validity, dlPFC recruitment, and executive-default mode interactions during emotional cueing.",
+            "date_fetched": "2026-12-01 20:24:15"
+        },
+        {
+            "title": "Temporal dynamics of spatial navigation and visuospatial attention: A review of EEG oscillations and event-related potentials.",
+            "link": "https://www.semanticscholar.org/paper/96cab39e65c434f1e59b3790aed2712e1b0cf4b8",
+            "relevance_score": 9,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The review synthesizes EEG oscillatory and ERP evidence for visuospatial attention, spatial memory, decision-making, cognitive control, and navigation processes.",
+            "date_fetched": "2026-12-01 20:24:15"
+        },
+        {
+            "title": "Geoeconomic threat, trust reallocation and AI-assisted decision-making: Neurocognitive and oculometric evidence.",
+            "link": "https://www.semanticscholar.org/paper/876bbd97c1c530eebf6bf4bdb16686ab7ea10b84",
+            "relevance_score": 5,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The study uses EEG and eye tracking to study human decision-making under uncertainty, but its core construct is trust in information sources rather than executive function.",
+            "date_fetched": "2026-12-01 20:24:15"
+        },
+        {
+            "title": "Effect of Theta Burst rTMS on Cognitive Deficits in Schizophrenia: A Double-blind Sham-controlled Study",
+            "link": "https://www.semanticscholar.org/paper/83079d82fe3f9e7885a513a22b20f9df277492cd",
+            "relevance_score": 8,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "This clinical neuromodulation study targets dlPFC and reports effects on attention, concentration, memory, and working memory in schizophrenia.",
+            "date_fetched": "2026-12-01 20:24:15"
+        },
+        {
+            "title": "When Should a Wearable Camera Record? EEG-Guided Context Capture Driven by a Sustained Brain State",
+            "link": "https://www.semanticscholar.org/paper/fd3466c9517af60173f3dee66ab64e9ab62179e9",
+            "relevance_score": 6,
+            "matched_area": "Area 3",
+            "filtered": false,
+            "reason": "The paper classifies sustained task-versus-rest brain states from EEG during working-memory blocks, making it relevant to cognitive-state assessment despite not modelling executive mechanisms.",
+            "date_fetched": "2026-12-01 20:24:15"
+        },
+        {
+            "title": "Representational geometry shapes noise-driven working memory errors",
+            "link": "https://www.semanticscholar.org/paper/ab120af19ea73f492ac21bb9d25264f1ab5e5be5",
+            "relevance_score": 10,
+            "matched_area": "Area 1",
+            "filtered": false,
+            "reason": "This paper directly links neural population geometry, noise, and behavioral error distributions in a working-memory task, providing a strong process-level account of working-memory limits.",
+            "date_fetched": "2026-12-01 20:24:15"
+        },
+        {
+            "title": "Longitudinal Increases in Ventral Attention Network Connectivity Predict Heightened Reward and Punishment Sensitivities via Self-Control Decline in Emerging Adulthood",
+            "link": "https://www.semanticscholar.org/paper/8c3ae69aafbfe9e2b41156b3f953f0dc82650383",
+            "relevance_score": 8,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The longitudinal fMRI study identifies ventral attention network connectivity as a neural marker of declining self-control and cognitive control.",
+            "date_fetched": "2026-12-01 20:24:15"
+        },
+        {
+            "title": "Internet gaming disorder symptoms and perceived cognitive flexibility: Longitudinal and resting-state EEG evidence.",
+            "link": "https://www.semanticscholar.org/paper/812cbcd50e7300b31a4c12615c232add79bc9ec8",
+            "relevance_score": 8,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The paper combines longitudinal behavioral data and resting-state EEG connectivity to study cognitive flexibility and executive-control-network function in relation to gaming-disorder symptoms.",
+            "date_fetched": "2026-12-01 20:24:15"
+        },
+        {
+            "title": "A tuned topographic map hierarchy formats visual working memory load",
+            "link": "https://www.semanticscholar.org/paper/ca154c0132d0506378ddb7e419b025760ee07539",
+            "relevance_score": 10,
+            "matched_area": "Area 1",
+            "filtered": false,
+            "reason": "This human 7T fMRI study uses neural encoding models to characterize how fronto-parieto-occipital maps represent visual working-memory load and predict behavior.",
+            "date_fetched": "2026-12-01 20:24:15"
+        },
+        {
+            "title": "Neurofeedback enhances a neural signature of selective attention to speech in cocktail-party settings",
+            "link": "https://www.semanticscholar.org/paper/6954793c5c2377c519d1b2ceb5456b65ba0e53cc",
+            "relevance_score": 9,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The paper directly studies EEG signatures and trainability of selective auditory attention, with links to comprehension in demanding listening conditions.",
+            "date_fetched": "2026-12-01 20:24:15"
+        },
+        {
+            "title": "Memory assessment using electrical stimulation in stereo-EEG: a national overview of clinical practices and proposal for a common methodological framework.",
+            "link": "https://www.semanticscholar.org/paper/32b43b5f03d6a2e432f7c5a40d2338431c6f25c7",
+            "relevance_score": 3,
+            "matched_area": "Area 3",
+            "filtered": false,
+            "reason": "The paper addresses clinical memory assessment using invasive SEEG stimulation, but it focuses on episodic-memory mapping in epilepsy rather than executive-function modelling or digital biomarkers.",
+            "date_fetched": "2026-12-01 20:24:15"
+        },
+        {
+            "title": "CASPR2 Antibody\u2010Associated Neurological Disorders: Clinical Spectrum and Outcomes From a Pooled Analysis",
+            "link": "https://www.semanticscholar.org/paper/c98417f112c7cbeb892053b0871086772222240a",
+            "relevance_score": 1,
+            "matched_area": "None",
+            "filtered": false,
+            "reason": "Cognitive impairment and memory deficits are reported as clinical features, but the paper is primarily a broad neuroimmunological outcomes review rather than an executive-function or assessment study.",
+            "date_fetched": "2026-12-01 20:24:15"
         }
     ]
 }
