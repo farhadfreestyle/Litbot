@@ -134,6 +134,105 @@
             "filtered": false,
             "reason": "Cognitive impairment and memory deficits are reported as clinical features, but the paper is primarily a broad neuroimmunological outcomes review rather than an executive-function or assessment study.",
             "date_fetched": "2026-12-01 20:24:15"
+        },
+        {
+            "title": "Involuntary and voluntary attention to competing working memory representations via peripheral retro-cues",
+            "link": "https://www.semanticscholar.org/paper/c94184d3214a618b4aa1ffcb176814347a640de5",
+            "relevance_score": 8,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The paper directly concerns how voluntary and involuntary attention operate over competing working-memory representations, a core executive-function topic relevant to cognitive modelling.",
+            "date_fetched": "2026-12-02 08:20:52"
+        },
+        {
+            "title": "Traceable Construction Scheduling from BIM/IFC: An Interactive Operational Model",
+            "link": "https://www.semanticscholar.org/paper/33107ee7da1b023682a5ae77d927934ac47c6b20",
+            "relevance_score": 0,
+            "matched_area": "None",
+            "filtered": true,
+            "reason": "The paper models construction scheduling and synthetic-agent operations rather than human or animal executive function or biological cognition.",
+            "date_fetched": "2026-12-02 08:20:52"
+        },
+        {
+            "title": "Testing the Acute Effects of Transcranial Photobiomodulation (tPBM) on Error and Conflict Monitoring: A Randomized Controlled Study.",
+            "link": "https://www.semanticscholar.org/paper/e7f7342cc6e80742a9b0bc691cc5e1aded09f6f0",
+            "relevance_score": 8,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The study targets error and conflict monitoring, central components of cognitive control, using a human randomized intervention design.",
+            "date_fetched": "2026-12-02 08:20:52"
+        },
+        {
+            "title": "Cognitive neural mechanisms underlying hazard anticipation in driving.",
+            "link": "https://www.semanticscholar.org/paper/d65694a1f574eba0e9dcb33e52a0c895a33b1d6c",
+            "relevance_score": 7,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "Hazard anticipation in driving involves attention, prediction, and action planning, with neural mechanisms that could inform models of applied executive control.",
+            "date_fetched": "2026-12-02 08:20:52"
+        },
+        {
+            "title": "Phase-Specific Frontocingulate Theta Stimulation Changes Motivated Cognition.",
+            "link": "https://www.semanticscholar.org/paper/8b5e88f08c2290407c3333b2d15658fad8b494cd",
+            "relevance_score": 9,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The paper provides causal human evidence that theta-phase coupling between dmPFC/dACC and dlPFC modulates motivated cognitive control and working-memory performance.",
+            "date_fetched": "2026-12-02 08:20:52"
+        },
+        {
+            "title": "Distributed activity in the human posterior putamen distinguishes goal-directed from habitual control.",
+            "link": "https://www.semanticscholar.org/paper/51fef0c291d6e227458f922ba693dc7a7781af4c",
+            "relevance_score": 9,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The study links fMRI activity during learning to individual differences in goal-directed versus habitual control, a key construct for computational models of decision making.",
+            "date_fetched": "2026-12-02 08:20:52"
+        },
+        {
+            "title": "The Relationship between Cyber Victimization with Emotion Regulation and Neurobiological Processes",
+            "link": "https://www.semanticscholar.org/paper/9db3fbc26193adfc0941a523e7cc7fc3f37a6d1e",
+            "relevance_score": 3,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The review mentions prefrontal control, emotion regulation, and cognitive flexibility, but its main focus is cybervictimization-related stress and mental health rather than executive-function modelling or assessment.",
+            "date_fetched": "2026-12-02 08:20:52"
+        },
+        {
+            "title": "Oscillatory burst dynamics in prefrontal cortex before and after working memory training",
+            "link": "https://www.semanticscholar.org/paper/fc012ed10703627395d3974436f195c59d6ad9f8",
+            "relevance_score": 9,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The paper reports macaque prefrontal oscillatory dynamics during working-memory training, directly informing neural mechanisms of working memory and task engagement.",
+            "date_fetched": "2026-12-02 08:20:52"
+        },
+        {
+            "title": "Frequency-dependent functional connectivity alterations in patients with cerebral small vessel disease-related cognitive impairment",
+            "link": "https://www.semanticscholar.org/paper/45b5c118a900e5f899fbd4cc9344386023c8347f",
+            "relevance_score": 8,
+            "matched_area": "Area 3",
+            "filtered": false,
+            "reason": "The study uses resting-state EEG connectivity and machine-learning classifiers to distinguish CSVD-related cognitive impairment, with specific involvement of attention-control networks.",
+            "date_fetched": "2026-12-02 08:20:52"
+        },
+        {
+            "title": "Alzheimer's Disease-Guided Metric Learning for Resting-State EEG-based Computer-Aided Diagnosis of Mild Cognitive Impairment.",
+            "link": "https://www.semanticscholar.org/paper/42731e146efa9686c7762754ebff630fcf5b7d69",
+            "relevance_score": 6,
+            "matched_area": "Area 3",
+            "filtered": false,
+            "reason": "The paper proposes an EEG-based metric-learning biomarker for MCI diagnosis, relevant to early cognitive-impairment assessment but not specifically focused on executive function.",
+            "date_fetched": "2026-12-02 08:20:52"
+        },
+        {
+            "title": "Spectacle-Mounted Eye-Tracking Error-Correction Metrics Retain a Modest Full-Sample Same-Day MoCA-B Association in the Presence of an Antisaccade Accuracy Floor",
+            "link": "https://www.semanticscholar.org/paper/7ccd2f6ba585c3885fa8522c0c8a8fea7d837fd1",
+            "relevance_score": 9,
+            "matched_area": "Area 3",
+            "filtered": false,
+            "reason": "The study uses spectacle-mounted eye tracking during antisaccade tasks to assess associations with MoCA-B in older adults, closely matching digital biomarker work on executive-control assessment.",
+            "date_fetched": "2026-12-02 08:20:52"
         }
     ]
 }
