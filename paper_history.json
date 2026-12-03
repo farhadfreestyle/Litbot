@@ -13204,6 +13204,69 @@
             "filtered": false,
             "reason": "The study uses spectacle-mounted eye tracking during antisaccade tasks to assess associations with MoCA-B in older adults, closely matching digital biomarker work on executive-control assessment.",
             "date_fetched": "2026-12-02 08:20:52"
+        },
+        {
+            "title": "Test Anxiety, Emotional Regulation, and Cognitive Performance: Moderating Effects of Mindfulness Practices Among Senior Secondary School Students in Owerri Municipal",
+            "link": "https://www.semanticscholar.org/paper/a9ca4bf1ae1dd392b83a820db333e1b722dad392",
+            "relevance_score": 5,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The study links test anxiety, emotion regulation, mindfulness, and working-memory-related cognitive performance in humans, but it is educational/psychometric rather than a computational or neuroscience model of executive function.",
+            "date_fetched": "2026-12-03 01:34:59"
+        },
+        {
+            "title": "Dopamine shifts striatal ramping dynamics",
+            "link": "https://www.semanticscholar.org/paper/7fbcfebbe41f62508f979771f2ff49e632141a1b",
+            "relevance_score": 9,
+            "matched_area": "Area 1",
+            "filtered": false,
+            "reason": "The paper combines striatal dopamine physiology, interval-timing behavior requiring working memory and attention, and a drift-diffusion model that predicts mouse and Parkinson's disease timing behavior.",
+            "date_fetched": "2026-12-03 01:34:59"
+        },
+        {
+            "title": "Multimodal definition and characterization of the tail of the ventral tegmental area through Sox14",
+            "link": "https://www.semanticscholar.org/paper/c16ffec01b68541dd49db848ba2c459fd6010f41",
+            "relevance_score": 1,
+            "matched_area": "None",
+            "filtered": false,
+            "reason": "The paper characterizes a dopaminergic inhibitory circuit in rodents with locomotion and place-avoidance outcomes, but it does not address planning, working memory, attention, cognitive control, or cognitive assessment.",
+            "date_fetched": "2026-12-03 01:34:59"
+        },
+        {
+            "title": "Acute Effects of Prolonged Intermittent Theta Burst Stimulation on Cortical Excitability: A Randomized Crossover TMS-EEG Study",
+            "link": "https://www.semanticscholar.org/paper/dfc3853911d637578367cbfe97ae67709f382330",
+            "relevance_score": 7,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The study measures EEG theta dynamics after left DLPFC stimulation and includes working memory and sustained attention outcomes, though its main framing is neuromodulation for depression rather than executive-function modelling.",
+            "date_fetched": "2026-12-03 01:34:59"
+        },
+        {
+            "title": "Brain rhythms during Instagram Reels viewing and subsequent performance on sustained attention and working memory: an EEG study",
+            "link": "https://www.semanticscholar.org/paper/70500f2124696ad323e0378c6d80dcf574632a7c",
+            "relevance_score": 7,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The paper directly examines EEG rhythms and subsequent sustained-attention and working-memory task performance in humans, although the effects are modest and the core context is short-form video exposure.",
+            "date_fetched": "2026-12-03 01:34:59"
+        },
+        {
+            "title": "Structural changes in brain tissue in patients with frontal epilepsy",
+            "link": "https://www.semanticscholar.org/paper/5a6bad106e7371af7579c1fcb87c06e79d45a0a5",
+            "relevance_score": 3,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The paper relates frontal-lobe epilepsy MRI abnormalities to broad cognitive impairment and dementia, but it does not specifically model or assess executive processes such as planning, working memory, or attention.",
+            "date_fetched": "2026-12-03 01:34:59"
+        },
+        {
+            "title": "A Preliminary Study of Cognitive Assessment in Acute Stroke Using an Eye-Tracking-Based Spatial Perspective-Taking Task",
+            "link": "https://www.semanticscholar.org/paper/b4d4cbe857b64c0aae517afe9b0f7ca731197e88",
+            "relevance_score": 7,
+            "matched_area": "Area 3",
+            "filtered": false,
+            "reason": "The title indicates an eye-tracking-based cognitive assessment task in an acute stroke population, making it relevant to digital biomarkers despite the absence of summary details.",
+            "date_fetched": "2026-12-03 01:34:59"
         }
     ]
 }
