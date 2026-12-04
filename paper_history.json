@@ -13348,6 +13348,24 @@
             "filtered": false,
             "reason": "The paper appears to study resting EEG as a brain-aging biomarker in alcohol use disorder, without a specific connection to planning, working memory, attention, or cognitive control.",
             "date_fetched": "2026-12-03 12:59:40"
+        },
+        {
+            "title": "Modeling digit span test performance in cancer patients: Deficits in working memory capacity",
+            "link": "https://www.semanticscholar.org/paper/bba9736564453f7fedb9d9e039d2bbc8e2a275a9",
+            "relevance_score": 10,
+            "matched_area": "Area 1",
+            "filtered": false,
+            "reason": "The paper's core contribution is a hierarchical Bayesian cognitive process model that decomposes digit span performance into working memory capacity, maintenance decline, and manipulation decline in a clinical human cohort.",
+            "date_fetched": "2026-12-04 03:54:23"
+        },
+        {
+            "title": "Team sports, mood, and working memory: A serial mediation model of mathematical performance in children and adolescents",
+            "link": "https://www.semanticscholar.org/paper/bedd35dd44cf14fea4b3b007e4958cfad7b21665",
+            "relevance_score": 4,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The paper includes human behavioural findings involving working memory as a mediator, but its main focus is sports participation, mood, and mathematical performance rather than modelling or assessing executive function.",
+            "date_fetched": "2026-12-04 03:54:23"
         }
     ]
 }
