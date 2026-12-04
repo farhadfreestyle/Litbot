@@ -1,0 +1,130 @@
+{
+    "papers": [
+        {
+            "title": "Cross-Stimulus Disentangled Representation Learning for Depression Screening With a High-Quality Public Benchmark.",
+            "link": "https://www.semanticscholar.org/paper/f3253ab9b2f3c89b595d530355a96e0ddc2d9b34",
+            "relevance_score": 3,
+            "matched_area": "Area 3",
+            "filtered": false,
+            "reason": "This appears to be a clinical-status screening benchmark using representation learning, but depression screening is only tangentially related to executive-function modelling or cognitive-impairment assessment.",
+            "date_fetched": "2026-12-04 19:31:01"
+        },
+        {
+            "title": "Beyond parroting: cognitive constraints and feature reconstruction in L2 mandarin tone imitation by Tibetan learners.",
+            "link": "https://www.semanticscholar.org/paper/2fd3a18e945e5cd6e72962e0d39c27fb4df7ce96",
+            "relevance_score": 3,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The paper concerns human cognitive constraints in language imitation, but its core focus is second-language phonetic learning rather than planning, working memory, attention, or cognitive control.",
+            "date_fetched": "2026-12-04 19:31:01"
+        },
+        {
+            "title": "Unique neurochemical and electrophysiological correlates of visual working memory.",
+            "link": "https://www.semanticscholar.org/paper/f9291b67e7d3158d99b81ebb7d8f7803ff8e1ce1",
+            "relevance_score": 10,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "This is a high-powered human MRS and EEG study directly linking parietal GABA and EEG correlates to visual working-memory capacity.",
+            "date_fetched": "2026-12-04 19:31:01"
+        },
+        {
+            "title": "How diet affects brain connectivity, cognitive function and mood: a systematic review.",
+            "link": "https://www.semanticscholar.org/paper/50f76bef2e45e0e507112ff3792b001d50334b9c",
+            "relevance_score": 2,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The review addresses brain connectivity and general cognitive function, but it is not specifically centred on executive-function mechanisms or computational assessment.",
+            "date_fetched": "2026-12-04 19:31:01"
+        },
+        {
+            "title": "Functional connectivity during reading comprehension correlates of reading fluency in children with self-limited epilepsy with centrotemporal spikes.",
+            "link": "https://www.semanticscholar.org/paper/d327fede190d3756012a5ba55eeb86e24a6f6e57",
+            "relevance_score": 6,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The study examines fMRI connectivity involving frontoparietal and attention networks and inhibitory control, but the main outcome is reading fluency in pediatric epilepsy.",
+            "date_fetched": "2026-12-04 19:31:01"
+        },
+        {
+            "title": "Mid-Frontal Theta Power Associated With Instruction-Based Modulations in Cognitive Stability and Flexibility.",
+            "link": "https://www.semanticscholar.org/paper/623b50ee5a2880970bbd25f5289b3cbbc21f2159",
+            "relevance_score": 9,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "Mid-frontal theta during cognitive stability and flexibility is directly relevant to EEG mechanisms of cognitive control.",
+            "date_fetched": "2026-12-04 19:31:01"
+        },
+        {
+            "title": "NeuroBlock: A Low-Cost EEG and Adaptive-Game System for Attention Monitoring and Cognitive Training in Children with Congenital Heart Disease",
+            "link": "https://www.semanticscholar.org/paper/3b671455fd2a9d4104a8c1f6aaa05176fc2e0733",
+            "relevance_score": 9,
+            "matched_area": "Area 3",
+            "filtered": false,
+            "reason": "This closely matches digital cognitive assessment by combining EEG-derived attention monitoring, adaptive behavioural game measures, and clinical neurodevelopmental rehabilitation.",
+            "date_fetched": "2026-12-04 19:31:01"
+        },
+        {
+            "title": "Chewing during working memory is associated with increased frontocentral theta and a flatter cortical aperiodic spectrum",
+            "link": "https://www.semanticscholar.org/paper/3032d6d8bc7b4dce4f1c1894e03fd35f756f5d08",
+            "relevance_score": 9,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "This human EEG study directly investigates working-memory-related frontomedial theta and spectral dynamics during a visuospatial n-back task.",
+            "date_fetched": "2026-12-04 19:31:01"
+        },
+        {
+            "title": "Comparative Effects of Aerobic Exercise, Resistance Exercise, and Concurrent Training on Executive Function, Prefrontal Oxygenation, and Circulating Biomarkers in Sedentary Male College Video Game Players: A Randomized Trial",
+            "link": "https://www.semanticscholar.org/paper/6768bd63290a71ec8bd9a079dd143c3c82c61556",
+            "relevance_score": 7,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The randomized trial measures executive-function tasks and prefrontal oxygenation, but its main contribution is an exercise-intervention comparison rather than a cognitive mechanism model.",
+            "date_fetched": "2026-12-04 19:31:01"
+        },
+        {
+            "title": "Feasibility of the See, Listen, Act intervention to address older adults perspectives on quality of rehabilitation",
+            "link": "https://www.semanticscholar.org/paper/cacd1f283c4e6ecca6b5f2ac088ba904463056e4",
+            "relevance_score": 0,
+            "matched_area": "None",
+            "filtered": false,
+            "reason": "The title indicates a rehabilitation quality intervention focused on older adults' perspectives, with no evident connection to executive-function modelling, neural mechanisms, or digital cognitive biomarkers.",
+            "date_fetched": "2026-12-04 19:31:01"
+        },
+        {
+            "title": "Applications of Deep Learning Models in Mild Cognitive Impairment: A Systematic Review of One Decade (2014\u20132024)",
+            "link": "https://www.semanticscholar.org/paper/249cf268224cb7eb961573e2a494a6b33549fae0",
+            "relevance_score": 5,
+            "matched_area": "Area 3",
+            "filtered": false,
+            "reason": "The review is relevant to automated MCI detection across neuroimaging and EEG modalities, but it is broad clinical AI methodology rather than executive-function-specific assessment or modelling.",
+            "date_fetched": "2026-12-04 19:31:01"
+        },
+        {
+            "title": "A Preliminary Study of Cognitive Assessment in Acute Stroke Using an Eye-Tracking-Based Spatial Perspective-Taking Task.",
+            "link": "https://www.semanticscholar.org/paper/b4d4cbe857b64c0aae517afe9b0f7ca731197e88",
+            "relevance_score": 8,
+            "matched_area": "Area 3",
+            "filtered": false,
+            "reason": "This is a clinical eye-tracking cognitive assessment study involving visuospatial and attentional processes in acute stroke, though it is preliminary and small-sample.",
+            "date_fetched": "2026-12-04 19:31:01"
+        },
+        {
+            "title": "Eye tracking in epilepsy: neurobiological rationale, clinical applications, and a translational research agenda.",
+            "link": "https://www.semanticscholar.org/paper/b85fe95cf0cade2d2f31261076dbf3c14dd6dfb7",
+            "relevance_score": 8,
+            "matched_area": "Area 3",
+            "filtered": false,
+            "reason": "The review is strongly relevant to eye-tracking biomarkers of executive dysfunction, especially antisaccade and voluntary saccade measures in epilepsy.",
+            "date_fetched": "2026-12-04 19:31:01"
+        },
+        {
+            "title": "Application value of CSVD burden combined with virtual reality eye-tracking-based cognitive assessment in identifying mild cognitive impairment in patients with cerebral small vessel disease.",
+            "link": "https://www.semanticscholar.org/paper/89acf4ff29a171d04212ba4e5b9dba546c86e166",
+            "relevance_score": 9,
+            "matched_area": "Area 3",
+            "filtered": false,
+            "reason": "This directly matches digital cognitive biomarker work by combining VR eye-tracking assessment with imaging burden to classify MCI in cerebral small vessel disease.",
+            "date_fetched": "2026-12-04 19:31:01"
+        }
+    ]
+}
