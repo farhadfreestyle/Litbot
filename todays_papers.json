@@ -44,6 +44,69 @@
             "filtered": false,
             "reason": "The study is primarily about antiseizure treatment effects, with only incidental MoCA and EEG secondary outcomes and no specific executive-function modelling or assessment focus.",
             "date_fetched": "2026-12-05 11:29:28"
+        },
+        {
+            "title": "Reward-state context and prediction-error history in adaptive value learning following reversal.",
+            "link": "https://www.semanticscholar.org/paper/1d5b714fb01bad7d9cea72ff19860167206998a5",
+            "relevance_score": 9,
+            "matched_area": "Area 1",
+            "filtered": false,
+            "reason": "The paper directly models human adaptive decision making in probabilistic reversal learning using reinforcement-learning and prediction-error-history models.",
+            "date_fetched": "2026-12-05 19:00:10"
+        },
+        {
+            "title": "A Spatiotemporal Code for Cognitive Flexibility in the Mid-Posterior Cerebellar Cortex",
+            "link": "https://www.semanticscholar.org/paper/01a945da703509427fbebc29e94ddf42cce830aa",
+            "relevance_score": 9,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The paper reports circuit-level neural evidence and computational behavioral modelling of cognitive flexibility, directly relevant to modelling executive control.",
+            "date_fetched": "2026-12-05 19:00:10"
+        },
+        {
+            "title": "Effects of repetitive transcranial magnetic stimulation on cognitive function in patients with alcohol use disorder.",
+            "link": "https://www.semanticscholar.org/paper/e5d2a68c717fa2b13ca6f944e6d304b6660a5ece",
+            "relevance_score": 2,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The title indicates a clinical neuromodulation study of cognition in alcohol use disorder, but there is no specific evidence of executive-function modelling or targeted assessment.",
+            "date_fetched": "2026-12-05 19:00:10"
+        },
+        {
+            "title": "Home-Based Transcranial Direct Current Stimulation in Children and Adolescents With ADHD: A Randomized Sham-Controlled Clinical Trial.",
+            "link": "https://www.semanticscholar.org/paper/f33e31613a1e4334a1dbb1efd8538d6728181605",
+            "relevance_score": 8,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The trial directly measures working memory and attention outcomes in ADHD after DLPFC-targeted stimulation paired with working-memory training.",
+            "date_fetched": "2026-12-05 19:00:10"
+        },
+        {
+            "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+            "link": "https://www.semanticscholar.org/paper/eb300fc489a478adc9f931e40c467a27fb13655d",
+            "relevance_score": 0,
+            "matched_area": "None",
+            "filtered": false,
+            "reason": "The title and missing summary provide no specific indication of relevance to executive function, cognitive modelling, neuroscience findings, or cognitive assessment.",
+            "date_fetched": "2026-12-05 19:00:10"
+        },
+        {
+            "title": "Dynamic Network Reconfigurations During Task Engagement Following Resting State in Adolescent Onset Schizophrenia.",
+            "link": "https://www.semanticscholar.org/paper/8cb0a20690a99522c9d030831422ea1065516c36",
+            "relevance_score": 4,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The paper appears to study task-related brain network dynamics in adolescent-onset schizophrenia, but the link to specific executive functions is unclear from the available information.",
+            "date_fetched": "2026-12-05 19:00:10"
+        },
+        {
+            "title": "Prognostic relevance of heart rate variability for cognitive outcomes in early Parkinson's disease.",
+            "link": "https://www.semanticscholar.org/paper/37ce74d6503d4d7da748b684887cdd5e937d3d61",
+            "relevance_score": 2,
+            "matched_area": "Area 3",
+            "filtered": false,
+            "reason": "The paper concerns a physiological biomarker for cognitive outcomes in Parkinson's disease, but it is not specifically about executive-function modelling or task-based cognitive assessment.",
+            "date_fetched": "2026-12-05 19:00:10"
         }
     ]
 }
