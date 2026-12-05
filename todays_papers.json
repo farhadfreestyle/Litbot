@@ -1,0 +1,49 @@
+{
+    "papers": [
+        {
+            "title": "Distinct and Common Motor and Auditory Predictive Correlates During Cue-Outcome Association Learning",
+            "link": "https://www.semanticscholar.org/paper/a385be03c803d68c1f5771279a1cc44181514e7f",
+            "relevance_score": 6,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "Human EEG findings on predictive cue-outcome learning and sensory attenuation could inform predictive-processing models, but the task is not centrally about executive function.",
+            "date_fetched": "2026-12-05 11:29:28"
+        },
+        {
+            "title": "Temporal dynamics of emotional interference during executive-control: a stage-based ERP investigation",
+            "link": "https://www.semanticscholar.org/paper/2e437f53bee53b824ceebfc6b803725ae831406f",
+            "relevance_score": 9,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The paper directly reports ERP and behavioural findings across inhibition, working memory updating, and set shifting, making it highly relevant to modelling executive control.",
+            "date_fetched": "2026-12-05 11:29:28"
+        },
+        {
+            "title": "Spatial Encoding for Continuously Moving Visual Objects is Robust to Spontaneous Attentional Lapses",
+            "link": "https://www.semanticscholar.org/paper/4fe56153015d37555faa3ded92291c8788bf0473",
+            "relevance_score": 9,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "This human EEG study provides task, pupil, ERP, spectral, and encoding-model evidence about sustained attention lapses and preserved spatial representations.",
+            "date_fetched": "2026-12-05 11:29:28"
+        },
+        {
+            "title": "Functional connectome fingerprinting across six years of adolescence reveals a reproducible network hierarchy",
+            "link": "https://www.semanticscholar.org/paper/043f29f69113bf931f80daea2efb6d6bcc7a7873",
+            "relevance_score": 4,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The paper identifies stable individual differences in frontoparietal and attention-control networks, but its core contribution is connectome fingerprinting rather than executive-function modelling or assessment.",
+            "date_fetched": "2026-12-05 11:29:28"
+        },
+        {
+            "title": "Association of Adjunctive Lacosamide Added to Levetiracetam versus Continued Levetiracetam Monotherapy with Seizure Control in Patients Aged \u226516 Years with Focal Epilepsy: A Retrospective Observational Study",
+            "link": "https://www.semanticscholar.org/paper/f190274ab407adaf20ddb2189750f4e3eefb21ae",
+            "relevance_score": 1,
+            "matched_area": "None",
+            "filtered": false,
+            "reason": "The study is primarily about antiseizure treatment effects, with only incidental MoCA and EEG secondary outcomes and no specific executive-function modelling or assessment focus.",
+            "date_fetched": "2026-12-05 11:29:28"
+        }
+    ]
+}
