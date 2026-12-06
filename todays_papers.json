@@ -1,0 +1,22 @@
+{
+    "papers": [
+        {
+            "title": "ERA26-RES-1625 Metabolically stalled synapse-engulfing microglia and compensatory phagocytic astrocytes in the prefrontal cortex in chronic kidney disease",
+            "link": "https://www.semanticscholar.org/paper/963b190687dd0121f16c02bc40e618924827b5f9",
+            "relevance_score": 6,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "Animal prefrontal cortex transcriptomic findings in CKD are relevant to mechanisms of executive function and working memory impairment, but the paper is primarily cellular pathology rather than behavioural or computational modelling.",
+            "date_fetched": "2026-12-06 11:23:26"
+        },
+        {
+            "title": "Mid\u2010Frontal Theta Power Associated With Instruction\u2010Based Modulations in Cognitive Stability and Flexibility",
+            "link": "https://www.semanticscholar.org/paper/623b50ee5a2880970bbd25f5289b3cbbc21f2159",
+            "relevance_score": 9,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "This human EEG task-switching study directly examines cognitive control, stability-flexibility tradeoffs, behaviour, and mid-frontal theta signatures relevant to modelling executive function.",
+            "date_fetched": "2026-12-06 11:23:26"
+        }
+    ]
+}
