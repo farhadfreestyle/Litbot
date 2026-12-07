@@ -13690,6 +13690,114 @@
             "filtered": false,
             "reason": "It is a clinical feasibility trial of VR cognitive training targeting memory and attention, but it has no modelling component and is not primarily a biomarker or classification study.",
             "date_fetched": "2026-12-06 18:58:28"
+        },
+        {
+            "title": "Longitudinal changes in tau burden and brain function during lecanemab treatment in Alzheimer\u2019s disease: a multimodal PET and rs-fMRI study",
+            "link": "https://www.semanticscholar.org/paper/c7c5e09b36595805a1198e3b596c3c03c812062f",
+            "relevance_score": 1,
+            "matched_area": "None",
+            "filtered": false,
+            "reason": "This is a human Alzheimer\u2019s multimodal imaging treatment study, but the title gives no specific link to executive function, planning, working memory, attention, or computational assessment.",
+            "date_fetched": "2026-12-07 12:40:10"
+        },
+        {
+            "title": "Cognitive Control, Low Beta Power and Habitual Worry in Adult ADHD.",
+            "link": "https://www.semanticscholar.org/paper/c21f4b1abdba522ea3ae122d85b4b9427f1f36c0",
+            "relevance_score": 8,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The paper appears centrally focused on cognitive control in adult ADHD with electrophysiological low-beta power, making it directly relevant to neural findings on executive function.",
+            "date_fetched": "2026-12-07 12:40:10"
+        },
+        {
+            "title": "Cognitive regulation and recovery from alcohol use disorder: a neural circuit perspective.",
+            "link": "https://www.semanticscholar.org/paper/2bf80eaf3fa1f048758a6a042043431a288758e9",
+            "relevance_score": 6,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The paper concerns cognitive regulation and neural circuits in alcohol use disorder, which is relevant to executive control but appears broader and less directly model-oriented.",
+            "date_fetched": "2026-12-07 12:40:10"
+        },
+        {
+            "title": "Medial prefrontal cortex serotonin input regulates cognitive flexibility in mice",
+            "link": "https://www.semanticscholar.org/paper/c02d67693f09c70c6bb0ca9a2b24abd8bbfa2636",
+            "relevance_score": 9,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "This animal study directly identifies prefrontal serotonergic mechanisms regulating cognitive flexibility in an attention set-shifting task, providing strong mechanistic evidence relevant to executive-function models.",
+            "date_fetched": "2026-12-07 12:40:10"
+        },
+        {
+            "title": "PARASYMPATHETIC MODULATION AND SELF-REPORTED EXECUTIVE FUNCTION CHANGES FOLLOWING CENTERING PRAYER IN ADULTS WITH ADHD: A PRELIMINARY CASE STUDY REPORT",
+            "link": "https://www.semanticscholar.org/paper/8b19775c31ebc366009b44b03a6318ae2df56330",
+            "relevance_score": 6,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "This preliminary ADHD case series measures executive-function change alongside autonomic physiology, but it relies on self-report and has limited mechanistic or modelling depth.",
+            "date_fetched": "2026-12-07 12:40:10"
+        },
+        {
+            "title": "From Attention Control to Stimulus Selection: Neural Mechanisms Revealed by Multivariate Decoding and Functional Connectivity Analyses.",
+            "link": "https://www.semanticscholar.org/paper/4e23c324e5b1b59ff062e1602fdbaabe9996c1ec",
+            "relevance_score": 9,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "This human fMRI study directly characterizes neural mechanisms of top-down spatial attention control and stimulus selection using decoding and connectivity analyses.",
+            "date_fetched": "2026-12-07 12:40:10"
+        },
+        {
+            "title": "Changes in working memory before and after a single bout of high-intensity complex training in sprinters: Evidence from EEG.",
+            "link": "https://www.semanticscholar.org/paper/24b88bde9239fa9aa7dc4db2ad60d088316e3e77",
+            "relevance_score": 7,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The paper examines spatial working memory performance and EEG changes in humans, although its main focus is an acute exercise manipulation and the design is preliminary.",
+            "date_fetched": "2026-12-07 12:40:10"
+        },
+        {
+            "title": "Sex\u2010specific Behavioral And Transcriptional Effects Of Immune Checkpoint Signaling Blockade By Pd1 And Pdl1 In App\u2010Ps1 Mice",
+            "link": "https://www.semanticscholar.org/paper/eb300fc489a478adc9f931e40c467a27fb13655d",
+            "relevance_score": 5,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "This mouse Alzheimer\u2019s study includes spatial working-memory behaviour and prefrontal molecular findings, but its main contribution is immunomodulatory treatment biology rather than executive-function modelling.",
+            "date_fetched": "2026-12-07 12:40:10"
+        },
+        {
+            "title": "Magnetoencephalography\u2010based Neural Oscillations And Functional Networks Of Working Memory In Older Adults With Amyloid\u2010\u03b2 Deposition",
+            "link": "https://www.semanticscholar.org/paper/d48f9c4ece244283ab965f53f6c71b5b02134839",
+            "relevance_score": 9,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "This human MEG study directly links amyloid status to phase-specific working-memory oscillations and functional network changes in older adults, making it highly relevant to executive-function biomarkers and modelling.",
+            "date_fetched": "2026-12-07 12:40:10"
+        },
+        {
+            "title": "Effects Of Hypertension And Hyperglycemia On Functional Brain Connectivity In Midlife And Latelife",
+            "link": "https://www.semanticscholar.org/paper/d425d29ec0f4f5ec0a5b52a97a11b71f488de5f6",
+            "relevance_score": 7,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "This large human rs-fMRI study links vascular risk factors to executive control network connectivity and executive function, though it is broader vascular-cognitive epidemiology rather than a direct executive-process model.",
+            "date_fetched": "2026-12-07 12:40:10"
+        },
+        {
+            "title": "Dynamic Network Reconfigurations During Task Engagement Following Resting State in Adolescent Onset Schizophrenia",
+            "link": "https://www.semanticscholar.org/paper/8cb0a20690a99522c9d030831422ea1065516c36",
+            "relevance_score": 8,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "The paper uses computational analysis of fMRI network dynamics during an executive-function task in schizophrenia, making it strongly relevant to neural mechanisms and potential biomarkers of cognitive control.",
+            "date_fetched": "2026-12-07 12:40:10"
+        },
+        {
+            "title": "Photobiomodulation Influences Alzheimer\u2019s Disease\u2010Relevant Neurophysiology Beyond Amyloid",
+            "link": "https://www.semanticscholar.org/paper/52529b8577324978cb6c3cdf62ad1bbb6b5a8b09",
+            "relevance_score": 5,
+            "matched_area": "Area 2",
+            "filtered": false,
+            "reason": "This Alzheimer\u2019s intervention summary includes executive-function outcomes and EEG/fMRI network measures, but its main focus is broad photobiomodulation physiology rather than executive-function mechanisms specifically.",
+            "date_fetched": "2026-12-07 12:40:10"
         }
     ]
 }
