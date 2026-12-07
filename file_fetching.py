@@ -26,6 +26,14 @@ EF_CONSTRUCTS = [
     "goal directed behavior",
     "selective attention",
     "attentional control",
+    "response inhibition",
+    "stop signal",
+    "set shifting",
+    "Stroop",
+    "flanker",
+    "go/no go",
+    "n back",
+    "conflict adaptation",
 ]
 
 MODELLING_METHODS = [
@@ -57,45 +65,57 @@ MODELLING_METHODS = [
     "parameter recovery",
     "model fitting",
     "computational psychiatry",
+    "linear ballistic accumulator",
+    "diffusion decision model",
+    "sequential sampling model",
+    "race model",
+    "hierarchical Bayesian",
+    "joint model",
+    "joint modelling",
+    "joint modeling",
+    "latent variable model",
+    "factor structure",
+    "psychometric model",
+    "computational phenotyping",
+    "model comparison",
+    "cognitive architecture",
 ]
 
 NEURO_METHODS = [
-    "EEG",
-    "MEG",
-    "fMRI",
-    "frontal theta",
-    "frontal midline theta",
-    "prefrontal cortex",
-    "frontoparietal",
-    "neural correlates",
-    "electrophysiology",
+    "model based EEG",
+    "model based fMRI",
+    "model based neuroscience",
+    "neural drift diffusion",
+    "trial level model",
+    "model parameters EEG",
+    "joint neural behavioral model",
+    "joint neural behavioural model",
 ]
 
 CLINICAL_CONSTRUCTS = [
-    "cognitive impairment",
-    "cognitive decline",
-    "cognitive assessment",
+    "executive function",
     "executive dysfunction",
-    "neuropsychological assessment",
+    "cognitive control",
+    "working memory",
 ]
 
 BIOMARKER_METHODS = [
-    "eye tracking",
+    "task reliability",
+    "test retest reliability",
+    "reliability paradox",
+    "individual differences",
+    "task battery",
+    "self regulation ontology",
     "digital biomarker",
     "digital biomarkers",
-    "virtual reality",
-    "virtual environment",
-    "serious game",
-    "behavioural task",
-    "behavioral task",
-    "EEG",
+    "eye tracking",
 ]
 
 # Modelling gets the largest quota because it is the rarest in the literature.
 STREAMS = {
     "modelling": {"constructs": EF_CONSTRUCTS, "methods": MODELLING_METHODS, "arxiv_max": 80, "s2_max": 80},
-    "neuro": {"constructs": EF_CONSTRUCTS, "methods": NEURO_METHODS, "arxiv_max": 30, "s2_max": 30},
-    "biomarker": {"constructs": CLINICAL_CONSTRUCTS, "methods": BIOMARKER_METHODS, "arxiv_max": 30, "s2_max": 30},
+    "neuro": {"constructs": EF_CONSTRUCTS, "methods": NEURO_METHODS, "arxiv_max": 20, "s2_max": 20},
+    "measurement": {"constructs": CLINICAL_CONSTRUCTS, "methods": BIOMARKER_METHODS, "arxiv_max": 30, "s2_max": 30},
 }
 
 HISTORY_FILE = "paper_history.json"

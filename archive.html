@@ -301,6 +301,17 @@
   </div>
 
 <script>
+// Older entries use matched_area (Area 1/2/3) and had no score threshold.
+// Map them onto the current Arc labels and apply the same threshold as the scorer.
+const SCORE_THRESHOLD = 5;
+function normalisePaper(p){
+  let arc = p.matched_arc || p.matched_area || 'None';
+  if (arc === 'Area 1') arc = 'Arc 1';
+  if (arc === 'Area 2' || arc === 'Area 3') arc = 'Arc 2';
+  if (arc !== 'Arc 1' && arc !== 'Arc 2') arc = 'None';
+  const score = p.relevance_score || 0;
+  return {...p, matched_arc: arc, filtered: Boolean(p.filtered) || score < SCORE_THRESHOLD || arc === 'None'};
+}
 let allPapers = [];
 
 function scoreColor(score){
@@ -422,7 +433,7 @@ fetch('paper_history.json', { cache: 'no-store' })
     return res.json();
   })
   .then(data => {
-    allPapers = data.papers || [];
+    allPapers = (data.papers || []).map(normalisePaper);
     render();
   })
   .catch(err => {

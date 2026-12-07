@@ -5,60 +5,65 @@ import os
 
 load_dotenv()
 client = OpenAI(base_url="https://elm.edina.ac.uk/api/v1",)
-text_file = open("todays_fetched_papers.txt", "r", encoding="utf-8").read()
 
+FETCHED_FILE = "todays_fetched_papers.txt"
+TODAYS_PAPERS = "todays_papers.json"
 
-input = f"""
-You are screening arXiv papers for a PhD researcher working on quantitative modelling of human executive function (planning, working memory, attention), for cognitive assessment and early detection of cognitive impairment.
+# Papers scoring below this are moved to "Filtered out" on the dashboard.
+# Decided here in code, not by the model, so the threshold is always applied.
+SCORE_THRESHOLD = 5
 
-His work spans three areas of interest, in descending but not exclusive priority:
+VALID_ARCS = {"Arc 1", "Arc 2"}
 
-Area 1, computational modelling of executive function: generative or inferential models of human planning, working memory, or attention. POMDP/MDP formulations, Bayesian inference (amortised or otherwise), active inference, reinforcement learning models of decision making, or other process models of cognition. This includes modelling work from the CS/ML community even when not validated on neural or eye tracking data, and even when not framed around clinical populations, as long as the object being modelled is human cognitive/executive function.
+text_file = open(FETCHED_FILE, "r", encoding="utf-8").read()
 
-Area 2, neuroscience findings on executive function: empirical findings, human or animal, about the neural or behavioural basis of planning, working memory, attention, or cognitive control, that could plausibly inform a computational model of these functions, even if the paper itself does no modelling. EEG findings (frontal midline theta, frontoparietal connectivity), fMRI, or behavioural/neuropsychological findings all count here.
+prompt = f"""
+You are screening papers for a PhD researcher whose thesis is quantitative and computational modelling of human executive function (EF): working memory, cognitive control, inhibition, task switching, planning and attention. His work fits formal models to EF task data (for example evidence accumulation models such as the drift diffusion model and the linear ballistic accumulator, joint and hierarchical Bayesian models, latent variable and psychometric models of EF structure) and uses model parameters as markers for cognitive assessment.
 
-Area 3, digital biomarkers and multimodal assessment: behavioural task or eye tracking based classification of cognitive style or clinical status, combined with EEG, distinguishing neurotypical and clinical groups. This is his applied/current project, not his broader research identity, so treat it as one valuable category among three rather than the only thing worth a high score.
+He is NOT interested in neuroscience for its own sake. Imaging, electrophysiology, clinical, pharmacological, intervention or animal studies are only useful to him when they fit or test a quantitative model of behaviour, or produce data or methods he could directly model.
 
-Step 1, hard filter, apply before scoring anything.
+Classify every paper into exactly one arc:
 
-A paper fails the filter and must receive a relevance score of 0 if it is about any of the following, regardless of shared vocabulary such as working memory, cognitive, or attention.
+Arc 1, EF modelling: the core contribution is a formal, quantitative model of human EF behaviour or cognition. Includes evidence accumulation models, reinforcement learning models, Bayesian observer or resource rational models, active inference, POMDP or MDP models of planning, hierarchical or joint models of several EF tasks, model based psychometrics, latent variable or factor models of EF, parameter estimation, model comparison and model identifiability work on EF tasks. Modelling papers from computer science or ML count when the object modelled is human cognition.
 
-Evaluating or benchmarking the cognitive abilities of AI models, LLMs, or generative systems.
-Video generation, video diffusion, image generation, or reasoning inside generative video or image models.
-KV cache, model memory, context window, or any use of the term memory referring to a machine learning system's internal state rather than a human or animal participant's cognition.
-Any paper where the study population is not human or animal (e.g. pure simulation with no grounding in biological cognition), UNLESS it is a computational modelling paper under Area 1 whose object of study is explicitly human cognitive/executive function.
+Arc 2, model ready EF data and assessment: work that does not build a cognitive model itself but is directly usable for modelling EF. Includes reliability and psychometrics of EF tasks, large multi task EF batteries or open datasets, computational phenotyping, model derived digital markers, and neural or eye tracking studies that relate model parameters or trial level EF behaviour to brain or gaze data.
 
-Papers that fail the filter must still appear in the output with score 0 and matched_area None, do not omit them, so the researcher can see what was excluded and why.
+None: everything else, including neural correlates of EF without a behavioural model, clinical or treatment outcome studies, animal or molecular studies, interventions (exercise, meditation, drugs, stimulation), general cognitive decline epidemiology, reviews without a modelling angle, and anything about AI systems.
 
-Step 2, score the papers that pass the filter, from 0 to 10, based on centrality to Areas 1 to 3 above, not on a fixed element count.
+Hard exclusions, always score 0 and arc None:
+Evaluating or benchmarking cognitive abilities of AI models, LLMs or generative systems.
+Image or video generation, or reasoning inside generative models.
+KV cache, context windows, or "memory" or "attention" meaning a machine learning system's internal state.
 
-9 to 10: paper's core contribution is a computational/generative model of human executive function (Area 1), or it directly reports EEG/behavioural/neural findings on executive function that are clearly usable in a computational model (Area 2), or it is a close methodological match to Area 3 (task/eye tracking/EEG combined for clinical classification).
-6 to 8: paper is substantially about executive function, planning, working memory, or attention in humans, with clear relevance to modelling or assessing it, but is narrower in scope, preliminary, or only partially overlaps with Areas 1 to 3.
-3 to 5: paper touches executive function or related cognitive constructs but the connection to modelling or assessment is incidental, tangential, or the core contribution is elsewhere (e.g. a general neuroimaging method paper that happens to include an EF task).
-1 to 2: paper is about human cognitive assessment or clinical cognitive monitoring generally, with no meaningful connection to executive function modelling specifically.
+Scoring, 0 to 10:
+9 to 10: Arc 1 paper whose model directly applies to standard EF tasks or EF structure (for example a new accumulator or joint model of inhibition or switching tasks).
+7 to 8: Arc 1 paper on a related cognitive process or a less central EF task, or a strong Arc 2 paper (large EF battery, task reliability for modelling, model parameters linked to neural or gaze data).
+5 to 6: Arc 2 paper with useful but partial relevance, or a modelling paper whose link to EF is indirect.
+3 to 4: EF behaviour or EF neural correlates with no model and no model ready contribution.
+1 to 2: cognition or clinical cognitive outcomes with only a passing link to EF.
+0: hard exclusions and unrelated papers.
 
-Do not require multiple elements (task, eye tracking, EEG, modelling) to co-occur for a high score. A pure modelling paper with no neural or eye tracking data, or a pure neuroscience findings paper with no modelling, can each independently score 9 to 10 if central to Area 1 or Area 2 respectively.
+Calibration rules:
+A neural, clinical or animal study without a quantitative behavioural model scores at most 4, even if it is directly about EF.
+"Computational analysis" of imaging data (decoding, connectivity, network analysis) is not cognitive modelling.
+Judge from the abstract. If the abstract is missing, judge from the title and score conservatively.
+Most papers on a normal day should score below 5. Do not inflate scores.
 
-if file is empty, return empty json with papers key and empty list value.
-Return valid JSON only, no preamble, no markdown fences, in this exact structure:
+If the input is empty, return {{"papers": []}}.
+
+Return valid JSON only, no preamble, no markdown fences, in exactly this structure:
 
 {{
   "papers": [
     {{
-      "title": "...",
-      "link": "...",
+      "title": "exact title from the input",
+      "link": "exact link from the input",
       "relevance_score": 0,
-      "matched_area": "Area 1" or "Area 2" or "Area 3" or "None",
-      "filtered": true or false,
-      "reason": "one sentence, specific, no filler",
-      "date_fetched": the date you see in the txt file as DateAdded
+      "matched_arc": "Arc 1" or "Arc 2" or "None",
+      "reason": "one sentence, specific, saying what model or modelling relevance the paper has, or what it lacks",
+      "date_fetched": "the DateAdded value from the input"
     }}
   ]
-}}
-
-if file was empty then:
-{{
-  "papers": []
 }}
 
 Papers to evaluate:
@@ -66,28 +71,52 @@ Papers to evaluate:
 {text_file}
 """
 
-response = client.responses.create(
-    model="gpt-5.5",
-    input=input
-)
 
-todays_papers = "todays_papers.json"
-new_data = json.loads(response.output_text)
+def clean_paper(paper):
+    """Make every paper match what the dashboard expects, whatever the model returned."""
+    try:
+        score = int(round(float(paper.get("relevance_score", 0))))
+    except (TypeError, ValueError):
+        score = 0
+    score = max(0, min(10, score))
+
+    arc = str(paper.get("matched_arc") or paper.get("matched_area") or "None").strip()
+    arc = " ".join(arc.lower().replace("area", "arc").split()).title()
+    if arc not in VALID_ARCS:
+        arc = "None"
+
+    return {
+        "title": paper.get("title", "").strip(),
+        "link": paper.get("link", "").strip(),
+        "relevance_score": score,
+        "matched_arc": arc,
+        "filtered": score < SCORE_THRESHOLD or arc == "None",
+        "reason": paper.get("reason", "").strip(),
+        "date_fetched": paper.get("date_fetched", ""),
+    }
 
 
+if text_file.strip():
+    response = client.responses.create(
+        model="gpt-5.5",
+        input=prompt,
+    )
+    new_data = json.loads(response.output_text)
+else:
+    new_data = {"papers": []}
 
+new_papers = [clean_paper(p) for p in new_data.get("papers", []) if p.get("title")]
 
-
-if not os.path.exists(todays_papers) or os.path.getsize(todays_papers) == 0:
+if not os.path.exists(TODAYS_PAPERS) or os.path.getsize(TODAYS_PAPERS) == 0:
     data = {"papers": []}
 else:
-    with open(todays_papers, "r") as file:
+    with open(TODAYS_PAPERS, "r") as file:
         data = json.load(file)
 
+data["papers"].extend(new_papers)
 
-if len(new_data["papers"]) > 0:
-    data["papers"].extend(new_data["papers"])
-
-
-with open(todays_papers, "w") as file:
+with open(TODAYS_PAPERS, "w") as file:
     json.dump(data, file, indent=4)
+
+kept = sum(not p["filtered"] for p in new_papers)
+print(f"Scored {len(new_papers)} papers, {kept} passed the filter.")
