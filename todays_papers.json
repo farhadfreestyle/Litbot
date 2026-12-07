@@ -107,6 +107,690 @@
             "filtered": false,
             "reason": "This Alzheimer\u2019s intervention summary includes executive-function outcomes and EEG/fMRI network measures, but its main focus is broad photobiomodulation physiology rather than executive-function mechanisms specifically.",
             "date_fetched": "2026-12-07 12:40:10"
+        },
+        {
+            "title": "A Human-Like Pedestrian Model for Automated Driving Simulations",
+            "link": "https://arxiv.org/abs/2609.29175v1",
+            "relevance_score": 6,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It proposes a POMDP and deep-RL model of human pedestrian decision behaviour, which is quantitative human cognition modelling but only indirectly related to executive-function tasks.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Where Cognition Lives: Dissecting Emergent from Computed Function in a Minimal Complete Cognitive Architecture",
+            "link": "https://arxiv.org/abs/2608.22347v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This studies reasoning, halting, and value allocation in artificial cognitive architectures and LLM-based systems rather than modelling human EF behaviour.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Activation-Guided Neuron Intervention to Induce Alzheimer's-Related Computational Language Phenotypes in a Large Language Model",
+            "link": "https://arxiv.org/abs/2608.03067v2",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is an intervention on internal neurons of a large language model, which falls under the hard exclusion for generative AI systems rather than human behavioural modelling.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Are Humans Evolved Instruction Followers? An Underlying Inductive Bias Enables Rapid Instructed Task Learning",
+            "link": "https://arxiv.org/abs/2606.29792v1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It is a position paper about instruction following with substantial AI analogy and no fitted quantitative model of human EF task behaviour.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Rapid Prototyping of Event-Driven Contextual Memory in the ACT-Up Cognitive Architecture",
+            "link": "https://arxiv.org/abs/2606.28045v1",
+            "relevance_score": 6,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It implements working memory, spreading activation, and associative learning in a cognitive architecture and demonstrates serial memory modelling, though not on core EF assessment tasks.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Shared hidden-factor information framework for multiple behavioral tasks",
+            "link": "https://arxiv.org/abs/2605.24707v1",
+            "relevance_score": 9,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It introduces a joint latent-factor model for multiple behavioural tasks including the Flanker task with subject-specific parameters for RTs and strategy dynamics, directly matching model-based EF psychometrics.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "NAACA: Training-Free NeuroAuditory Attentive Cognitive Architecture with Oscillatory Working Memory for Salience-Driven Attention Gating",
+            "link": "https://arxiv.org/abs/2605.13651v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This concerns attention and working memory mechanisms inside audio language models, which is excluded as AI-system memory or attention rather than human EF modelling.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Particle Monte Carlo Tree Search",
+            "link": "https://arxiv.org/abs/2605.08982v4",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It is a reinforcement-learning and MCTS algorithm for AI benchmark domains, not a model of human executive function.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Attention to task structure for cognitive flexibility",
+            "link": "https://arxiv.org/abs/2604.13281v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Although it uses cognitive-flexibility language, the work evaluates artificial multi-task learning architectures rather than fitting or testing a model of human EF behaviour.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "A Normative Theory of Decision Making from Multiple Stimuli: The Contextual Diffusion Decision Model",
+            "link": "https://arxiv.org/abs/2603.28600v1",
+            "relevance_score": 10,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It develops a formal extension of the diffusion decision model and applies it across core EF paradigms including Flanker, AX-CPT, Stop-Signal, cueing, and prospective memory tasks.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Multiview Graph Fusion with Covariates",
+            "link": "https://arxiv.org/abs/2603.22215v2",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "The Bayesian graph model is mainly a statistical method for multiview connectivity and is only illustrated on cognitive-control fMRI, without a behavioural EF model.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "From Language to Action: Can LLM-Based Agents Be Used for Embodied Robot Cognition?",
+            "link": "https://arxiv.org/abs/2603.03148v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This evaluates LLM-based robotic agents with planning and memory components, which is excluded as AI-system cognition rather than human EF modelling.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "ESTAR: Early-Stopping Token-Aware Reasoning For Efficient Inference",
+            "link": "https://arxiv.org/abs/2602.10004v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It studies early stopping in large reasoning models, which is a hard-excluded AI inference topic and not human cognitive control modelling.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "CogRec: A Cognitive Recommender Agent Fusing Large Language Models and Soar for Explainable Recommendation",
+            "link": "https://arxiv.org/abs/2512.24113v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is an LLM- and Soar-based recommender agent for AI recommendation systems, not a human EF model.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Cognitive Foundations for Reasoning and Their Manifestation in LLMs",
+            "link": "https://arxiv.org/abs/2511.16660v3",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It evaluates and guides reasoning in LLMs, which falls under the hard exclusion for benchmarking cognitive abilities of AI models.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "When control slips away: temporal dynamics of learned helplessness and cognitive flexibility under reward uncertainty",
+            "link": "https://www.semanticscholar.org/paper/95e895f564d76ba5b8f87332e6db85d79a312ce6",
+            "relevance_score": 7,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It applies hidden Markov modelling and trial-level behavioural clustering to a voluntary task-switching paradigm, making it relevant to computational modelling of cognitive flexibility.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Collegiate badminton expertise is associated with interference-control and response-inhibition task performance: a cross-sectional expert\u2013novice study",
+            "link": "https://www.semanticscholar.org/paper/6e7eea8fefb638762c6d85598d6d7c2b69e90e2c",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It reports Stroop and Go/NoGo performance differences with mixed-effects statistics but no cognitive model or model-ready EF assessment contribution.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Multitarget Visual Search Flexibly Switches Between Concurrent and Sequential Search Modes",
+            "link": "https://www.semanticscholar.org/paper/eea8168931e8da4badbbb41aeda476bf0bec7761",
+            "relevance_score": 7,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It uses trial-level modelling to infer concurrent versus sequential search modes in a working-memory-guided attention task, which is a relevant formal account of attentional control.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Model-based EEG phenotyping uncovers distinct neurocomputational mechanisms underlying learning impairments across psychopathologies",
+            "link": "https://www.semanticscholar.org/paper/86c323bc64241c14acb922fafc322429f15e8217",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It combines computational modelling of working-memory and reinforcement-learning mechanisms with EEG phenotyping, producing model parameters relevant to cognitive assessment despite the clinical focus.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Model-Based Electroencephalography Phenotyping Uncovers Distinct Neurocomputational Mechanisms Underlying Learning Impairments Across Psychopathologies",
+            "link": "https://www.semanticscholar.org/paper/a66b611625cc49b69f461a6ce17f7d1ae1d4286b",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It uses computational modelling to quantify the interplay between working memory and reinforcement learning and links latent parameters to EEG dynamics across clinical groups.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Beyond criterion: cognitive flexibility in wild striated caracaras",
+            "link": "https://www.semanticscholar.org/paper/5289158d7ca1e816f3908bdade1819935c57c6d5",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It advocates trial-level learning-curve analysis, but the study is an animal reversal-learning paper rather than human EF modelling or assessment.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Mental Effort Cost Learning is Retrospective",
+            "link": "https://www.semanticscholar.org/paper/5dd2eb8b45d828770532ad658839d2a2411501f0",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It tests temporal-difference versus retrospective prediction-error models of mental effort cost learning using behaviour and model-based fMRI, relevant to computational cognitive-control theory.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Neurocomputational mechanisms underlying the distinct motivational influences of reward and punishment on cognitive control",
+            "link": "https://www.semanticscholar.org/paper/d3c2ad34228b95534c2e8a5c580345090312a31e",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It uses a model-based multi-incentive cognitive-control task to dissociate reward- and punishment-driven control strategies and their neural correlates.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Reliability of triggering the stop process is related to prefrontal-subthalamic hyperdirect pathway recruitment",
+            "link": "https://www.semanticscholar.org/paper/50736136a6c8834852c2088e71fbd2a9b807a5fd",
+            "relevance_score": 8,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "It links stop-signal model quantities such as SSRT and trigger failures to fMRI activity in a large dataset, making it strong model-ready EF neuroscience.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Beyond peaks and troughs: Multiplexed performance monitoring signals in the EEG",
+            "link": "https://www.semanticscholar.org/paper/3f9d8bf452e363f5895dc9be0099281d6a8ac542",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "It is a review, but its focus on computational modelling and model-based single-trial EEG analyses of performance monitoring gives it methodological relevance.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "The neurocognitive role of working memory load when Pavlovian motivational control affects instrumental learning",
+            "link": "https://www.semanticscholar.org/paper/4eef75bb56284b5540e987f563cc513dee62b6b5",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It fits computational models of working-memory and reinforcement-learning contributions to an instrumental-learning task and links parameters to fMRI signals.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Learning Cognitive Flexibility: Neural Substrates of Adapting Switch-Readiness to Time-Varying Demands",
+            "link": "https://www.semanticscholar.org/paper/97cc1270ac7de47d6ced46279ca12db20fe83446",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It fits reinforcement-learning algorithms to trial-wise RTs in a task-switching paradigm and uses prediction errors to model dynamic cognitive flexibility.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Learning of irrelevant stimulus-response associations modulates cognitive control",
+            "link": "https://www.semanticscholar.org/paper/7c58e3e5d3ae6e45e80c298b7994b9b696e376ab",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It quantitatively models learning of irrelevant stimulus-response associations in a Simon conflict task and relates trial-wise prediction errors to behaviour and fMRI.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Working memory representations in visual cortex mediate distraction effects",
+            "link": "https://www.semanticscholar.org/paper/d78bf79b80c1edd02974709b4c9c1a06806039a9",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "It uses model-based fMRI and behavioural memory errors to relate neural representation fidelity to working-memory distraction effects, but it is mainly a neural decoding study.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Hyperbolic trade-off: The importance of balancing trial and subject sample sizes in neuroimaging",
+            "link": "https://www.semanticscholar.org/paper/4e3b62758a6856204aad07f69922f3d2e4eb0e43",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "It uses hierarchical modelling and simulations to guide trial-level versus condition-level analysis in cognitive-control neuroimaging and behavioural designs, but does not build an EF model.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Working Memory Representations in Visual Cortex Mediate the Effects of Distraction",
+            "link": "https://www.semanticscholar.org/paper/179c743298bdb83d35c4cb4aa59d7e0f7757d4f3",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "It provides model-based fMRI measures tied to behavioural working-memory errors under distraction, useful as model-ready neural data but not a cognitive EF model.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Evidence accumulation, not \u201cself-control,\u201d explains why the dlPFC activates during normative choice",
+            "link": "https://www.semanticscholar.org/paper/04a4d87fd3c69cacb9497894346da080f0d4843b",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It applies an attribute-based neural drift diffusion model to self-control and normative-choice tasks, directly using evidence accumulation to explain cognitive-control-related behaviour and fMRI.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "The Dynamics of Feedback-based Learning is Modulated by Working Memory Capacity",
+            "link": "https://www.semanticscholar.org/paper/b816ed5699c454154b248700bf21ff630ae8ef00",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It fits computational reinforcement-learning models to reversal learning and examines how working-memory capacity modulates learning rates, choice stochasticity, and model-based EEG signals.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "A Bayesian brain model of adaptive behavior: an application to the Wisconsin Card Sorting Task",
+            "link": "https://www.semanticscholar.org/paper/a243b4aa3f266e0a6a819f018d28bbc0d5192978",
+            "relevance_score": 10,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It proposes and validates a Bayesian computational model for WCST behaviour, decomposing set shifting and feedback-based rule inference into individual-level cognitive parameters.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "X-OmniClaw Technical Report: A Unified Mobile Agent for Multimodal Understanding and Interaction",
+            "link": "https://arxiv.org/abs/2605.05765v2",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It describes memory and action modules in a mobile AI agent, which is excluded as AI-system cognition rather than human EF modelling.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Multidimensional Bayesian Active Machine Learning of Working Memory Task Performance",
+            "link": "https://arxiv.org/abs/2510.00375v3",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It develops a Bayesian Gaussian-process adaptive-classification model for multidimensional working-memory task performance, directly relevant to model-based cognitive assessment.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "REVELIO: Universal Multimodal Task Load Estimation for Cross-Domain Generalization",
+            "link": "https://arxiv.org/abs/2509.01642v2",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "It provides a multimodal dataset and modelling framework for estimating task load across domains including a working-memory task, but the model is a classifier rather than a cognitive EF model.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Beyond variance: sensitivity-based dimensions in brain networks underlie individual differences in cognitive ability",
+            "link": "https://arxiv.org/abs/2501.19106v3",
+            "relevance_score": 4,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It uses computational modelling of task-fMRI brain networks to predict working-memory performance, but lacks a quantitative behavioural model of EF task data.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Operators' cognitive performance under extreme hot-humid exposure and its physiological-psychological mechanism based on ECG, fNIRS, and Eye Tracking",
+            "link": "https://arxiv.org/abs/2403.00020v2",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It studies heat-stress effects on cognition with physiological measures but does not fit a behavioural EF model or provide model-ready EF psychometrics.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Cybersickness, Cognition, & Motor Skills: The Effects of Music, Gender, and Gaming Experience",
+            "link": "https://arxiv.org/abs/2302.13055v1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It is an intervention-style VR cybersickness study with working-memory outcomes but no quantitative cognitive model of EF behaviour.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Linking Theories and Methods in Cognitive Sciences via Joint Embedding of the Scientific Literature: The Example of Cognitive Control",
+            "link": "https://arxiv.org/abs/2203.11016v2",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "It uses literature embeddings to map cognitive-control constructs to tasks and could support EF task-battery design, but it does not model behavioural data.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Cross-Subject Domain Adaptation for Classifying Working Memory Load with Multi-Frame EEG Images",
+            "link": "https://arxiv.org/abs/2106.06769v5",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It is a deep-learning EEG workload classifier and domain-adaptation method, not a cognitive model of working-memory behaviour.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Audiovisual Speech-In-Noise (SIN) Performance of Young Adults with ADHD",
+            "link": "https://arxiv.org/abs/2004.08390v1",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It reports a small ADHD speech-in-noise and eye-tracking pilot with EF relevance but no formal behavioural model or psychometric modelling contribution.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Controllability Analysis of Functional Brain Networks",
+            "link": "https://arxiv.org/abs/2003.08278v1",
+            "relevance_score": 4,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It applies network control theory to functional brain dynamics and cognitive task performance, but this is computational neuroscience rather than behavioural EF modelling.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Cognitive Assessment Estimation from Behavioral Responses in Emotional Faces Evaluation Task -- AI Regression Approach for Dementia Onset Prediction in Aging Societies",
+            "link": "https://arxiv.org/abs/1911.12135v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "It uses behavioural responses and reaction times from a working-memory-related task to estimate MoCA scores as digital biomarkers, but relies on generic regression rather than cognitive modelling.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Eye Gaze Metrics and Analysis of AOI for Indexing Working Memory towards Predicting ADHD",
+            "link": "https://arxiv.org/abs/1906.07183v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "It links eye-tracking features during a working-memory task to ADHD prediction, providing potentially model-ready gaze and behavioural markers without a formal cognitive model.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Multiscale and multimodal network dynamics underpinning working memory",
+            "link": "https://arxiv.org/abs/1901.06552v1",
+            "relevance_score": 4,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It builds a neural oscillator model of fMRI network interactions related to working-memory performance, but does not model trial-level behavioural EF data.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Sex differences in network controllability as a predictor of executive function in youth",
+            "link": "https://arxiv.org/abs/1801.04623v1",
+            "relevance_score": 4,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It uses structural brain network controllability to predict EF and n-back activation, but it is a neural correlates study without a behavioural cognitive model.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Adaptive coordination of working-memory and reinforcement learning in non-human primates performing a trial-and-error problem solving task",
+            "link": "https://arxiv.org/abs/1711.00698v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It fits combined working-memory and reinforcement-learning models to trial-by-trial choices and RTs, but the data are from non-human primates rather than human EF tasks.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Cognitive Control in the Controllable Connectome",
+            "link": "https://arxiv.org/abs/1606.09185v1",
+            "relevance_score": 4,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It relates structural brain network controllability to Stroop, switching, attention, and n-back performance, but provides no behavioural EF model beyond neural network-control metrics.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Learning-Induced Autonomy of Sensorimotor Systems",
+            "link": "https://arxiv.org/abs/1403.6034v1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It is a motor-skill fMRI network analysis with only indirect cognitive-control relevance and no behavioural EF model.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Beyond musical training: Musical reward sensitivity relates to verbal learning in amnestic mild cognitive impairment.",
+            "link": "https://www.semanticscholar.org/paper/f54f150a19d0777b499c532c7506792d375a02b9",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It is a clinical correlational study of musical reward sensitivity and cognitive outcomes in aMCI with no EF behavioural model.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Baseline cognitive abilities shape the effects of transcranial electrical stimulation on object-location associative memory",
+            "link": "https://www.semanticscholar.org/paper/14b30000bc9b88377f13a0374f0b84a7062d1954",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It is a brain-stimulation intervention study of associative memory moderated by cognitive abilities, without a quantitative behavioural EF model.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "The effect of working memory capacity and pitch aptitude on the phonetic accuracy of intonation imitation.",
+            "link": "https://www.semanticscholar.org/paper/87304a723f9dc3f595e5365cdffb3a55b2933c65",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It relates working-memory capacity to intonation imitation accuracy but has no formal EF model and is outside core EF assessment.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Gene\u2010environment Associations With Cognitive Performance: Apoe \u03b54 And Cardiovascular Risk Factors In The Latam\u2010fingers Cohort",
+            "link": "https://www.semanticscholar.org/paper/78482252caa66396d6afb95bf12627394698e2f0",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It is cognitive-aging epidemiology on APOE and cardiovascular factors with no executive-function modelling angle.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "A psychometric problem hidden in plain sight: Problematic aspects of running digits as a WAIS-5 working memory index subtest.",
+            "link": "https://www.semanticscholar.org/paper/642023904789054753e5bee33eb8e3832e19dd29",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "It critiques reliability and construct validity of a WAIS-5 working-memory subtest, making it relevant to model-ready psychometric assessment of working memory.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Development and validation of the Home Observation Pediatric Evaluation (HOPE): a home video assessment of activity and participation of children with disabilities.",
+            "link": "https://www.semanticscholar.org/paper/2704f9590697fa1b9e3e4e8bc994391749ff88f0",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It validates a broad functional assessment tool for children with disabilities and only indirectly touches EF through correlations, with no EF modelling contribution.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "With or Without a Goalkeeper: Visual Strategies and Performance in Soccer Penalty Kicks",
+            "link": "https://www.semanticscholar.org/paper/a6d2151219c5227a28733de894d445245680d377",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It studies gaze and attention in a sport task but does not fit a cognitive model or provide EF assessment data of direct modelling value.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Edge-Centric Network Control Theory Predicts Executive Function and Perceived Stress in Adolescents",
+            "link": "https://www.semanticscholar.org/paper/b3f14bd68bba35bdbebbe36b10d956086b882e2e",
+            "relevance_score": 4,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It uses neural network-control metrics to predict EF and stress, but this is computational neuroimaging rather than behavioural EF modelling.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "A test-retest reliability and multiverse analysis of denoising pipelines in four common functional MRI task paradigms",
+            "link": "https://www.semanticscholar.org/paper/f8f43e692cf3de9b7ba58cc21f2fab3e1b31862a",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "It evaluates test-retest reliability of fMRI paradigms including n-back and Go/No-Go, useful for model-ready EF task data quality though focused on imaging pipelines.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Driver vulnerability under fatigue: examining the effect of mental fatigue, and neuroticism on executive function",
+            "link": "https://www.semanticscholar.org/paper/be1cbf41450c8d5c6a26990411da7cec8299b6e0",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Based on the title alone, it appears to study fatigue effects on EF without indicating a quantitative behavioural model, so relevance is limited.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Executive function predicts self\u2010injurious behaviour in autistic children with co\u2010occurring intellectual disability",
+            "link": "https://www.semanticscholar.org/paper/a5296b63d864db61677814c2c860b93af8488c2a",
+            "relevance_score": 7,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "It develops and validates a direct EF task battery and latent EF factor in a clinical sample, providing model-ready assessment data despite not fitting a cognitive process model.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Executive functioning difficulties and aggression subtypes in adolescents with conduct disorder: the moderating role of sleep problems",
+            "link": "https://www.semanticscholar.org/paper/0e4ecf61fa98c1f5b64dd397f7f089c9824487ec",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It is a clinical regression study linking EF difficulties, sleep, and aggression outcomes, without formal EF task modelling.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Hands-on or screen-on? The role of training approach in spatial skill development and transfer to mathematics.",
+            "link": "https://www.semanticscholar.org/paper/fe9b5ba5912622fde47a44b695ee6c9235555f4b",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It is a spatial-skill training intervention with working memory as a moderator, not a quantitative EF modelling paper.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Test\u2013retest reliability and practical suitability of cognitive outcomes for monitoring change in Parkinson\u2019s disease",
+            "link": "https://www.semanticscholar.org/paper/420978327dc03dfa39863ea65e8ad23e2c673aca",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "From the title, it appears to address reliability of cognitive outcome measures for longitudinal monitoring, which is partially useful for model-ready assessment despite the clinical context.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Toward a Multi\u2010Component Framework of Grammar Development: Links With Rhythm Processing and Executive Functions",
+            "link": "https://www.semanticscholar.org/paper/de170e83372cb9827e9de5cef585caa8c693339c",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It relates inhibition and working memory to grammar development using individual-difference analyses but lacks a formal EF model.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Assessment of conversational pragmatics (ACP): Validation of a screening tool for pragmatic difficulties in children aged 6-11 with spoken language difficulties.",
+            "link": "https://www.semanticscholar.org/paper/33d1fd1d4ea60d32640a3495deabdf756134e667",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It validates a pragmatic-language screening questionnaire and mentions EF only as background, with no EF task or cognitive model.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "ACC Sulcal Morphology as a Neurodevelopmental Marker of Proactive and Reactive Cognitive Control among Adolescents",
+            "link": "https://www.semanticscholar.org/paper/e85b129018c755740f976d149a905abec76fe0cd",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It links ACC morphology to AX-CPT proactive and reactive control measures but does not fit a behavioural model or provide model-based parameters.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Shrinking reefs, shrinking minds? Reef complexity and social rank shape damselfish cognition",
+            "link": "https://www.semanticscholar.org/paper/5f1edfeaf9651e78a90403d4f5cb64c0b876fa70",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It is an animal inhibitory-control study with ecological predictors and no relevance to human EF computational modelling beyond a passing construct overlap.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Classroom-Based Auditory Cognitive Training in Typically Developing Children.",
+            "link": "https://www.semanticscholar.org/paper/27da38e9e4b0af20923836deb9ce9eecf1648654",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It is an auditory-cognitive training study with EF outcomes but no quantitative behavioural model and an intervention focus.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Exploring cognitive and emotional predictors of adaptive information search.",
+            "link": "https://www.semanticscholar.org/paper/a5299d114e001174a63313e9424e3c98de6e32fb",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It studies individual differences in working memory and numeracy during information search but uses exploratory predictor analyses rather than a formal search or EF model.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Does inhibition or attention predict working memory in children with ADHD? Examining age as a moderator.",
+            "link": "https://www.semanticscholar.org/paper/403cdb5592cf1e8c9c73ccdf59c3adb8b485c753",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It uses regression to relate attention and inhibition scores to working-memory components in ADHD, but does not build a quantitative EF model.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Idiosyncratic Random Behavior in a Massive Online Sample.",
+            "link": "https://www.semanticscholar.org/paper/0cd66efffe8e7268e3cfa0f5969ae1bd70f2d212",
+            "relevance_score": 6,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It uses a simple computational model to characterize individual random-sequence generation behaviour at large scale, relevant to human cognitive modelling but only indirectly tied to EF.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Teaching German Grammar Through Communicative and Task-Based Approaches",
+            "link": "https://www.semanticscholar.org/paper/516bacf9e78c7b8a95bc6b70905259d1f6149705",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It is a conceptual language-instruction review with no quantitative EF modelling or model-ready EF data.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Sequential Sampling from Memory Underlies Perceptual Decisions Unyoked from Actions.",
+            "link": "https://www.semanticscholar.org/paper/b1e01c868810f61416102d428020fe868a9c2f5c",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It fits a bounded diffusion model in which participants sequentially sample stored sensory evidence from working memory, directly linking evidence accumulation and memory-guided decision processes.",
+            "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Suppressing autobiographical memories in adolescents: evidence from a think/no-think task.",
+            "link": "https://www.semanticscholar.org/paper/8734604c1f41ca836dc267bdaa4d716b2853abc1",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It studies retrieval suppression behaviour in adolescents using a Think/No-Think task but provides no formal computational model of cognitive control.",
+            "date_fetched": "2026-12-07 15:17:17"
         }
     ]
 }
