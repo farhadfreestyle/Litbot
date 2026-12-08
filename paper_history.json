@@ -14491,6 +14491,33 @@
             "filtered": true,
             "reason": "The study uses eye-tracking measures of cognitive load and includes a working-memory span measure, but it does not propose or test a formal cognitive model of executive function or provide a dedicated model-ready EF dataset.",
             "date_fetched": "2026-12-08 00:09:18"
+        },
+        {
+            "title": "Reflective Dual-level Memory-augmented Agent for Long Video Comprehension",
+            "link": "https://arxiv.org/abs/2612.10379v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Hard exclusion because it studies memory and reasoning mechanisms inside a large multimodal AI video agent rather than modelling human executive function behaviour.",
+            "date_fetched": "2026-12-08 13:56:33"
+        },
+        {
+            "title": "SPM: Surgical Plasticity Maintenance for Lifelong Reinforcement Learning in Big-World Environments",
+            "link": "https://arxiv.org/abs/2612.08289v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a deep reinforcement learning method for maintaining plasticity in artificial agents, not a model of human cognition or EF task behaviour.",
+            "date_fetched": "2026-12-08 13:56:33"
+        },
+        {
+            "title": "Unsupervised Discovery of Individual Differences with Neural Networks",
+            "link": "https://arxiv.org/abs/2612.08260v1",
+            "relevance_score": 6,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It proposes a neural-network model of human behavioural individual differences across reward-learning tasks with computational phenotyping relevance, but the EF link is indirect despite a relation to working-memory capacity.",
+            "date_fetched": "2026-12-08 13:56:33"
         }
     ]
 }
