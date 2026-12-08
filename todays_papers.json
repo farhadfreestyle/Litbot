@@ -791,6 +791,15 @@
             "filtered": true,
             "reason": "It studies retrieval suppression behaviour in adolescents using a Think/No-Think task but provides no formal computational model of cognitive control.",
             "date_fetched": "2026-12-07 15:17:17"
+        },
+        {
+            "title": "Use of Eye-Tracking Technology to Investigate Cognitive Load Theory",
+            "link": "https://arxiv.org/abs/1803.02499v1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "The study uses eye-tracking measures of cognitive load and includes a working-memory span measure, but it does not propose or test a formal cognitive model of executive function or provide a dedicated model-ready EF dataset.",
+            "date_fetched": "2026-12-08 00:09:18"
         }
     ]
 }
