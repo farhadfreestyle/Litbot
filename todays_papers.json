@@ -1,0 +1,13 @@
+{
+    "papers": [
+        {
+            "title": "Executive functioning difficulties and aggression subtypes in adolescents with conduct disorder: the moderating role of sleep problems.",
+            "link": "https://www.semanticscholar.org/paper/0e4ecf61fa98c1f5b64dd397f7f089c9824487ec",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a clinical longitudinal regression study of EF difficulties, sleep, and aggression with no formal cognitive model, EF task modelling, or model-ready behavioural dataset contribution.",
+            "date_fetched": "2026-12-10 17:42:18"
+        }
+    ]
+}
