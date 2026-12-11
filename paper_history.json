@@ -14797,6 +14797,42 @@
             "filtered": false,
             "reason": "The paper uses computational modelling of human choice behaviour to quantify how cognitive fatigue from a working-memory task changes subjective costs of physical effort, though the target task is only indirectly related to core executive-function paradigms.",
             "date_fetched": "2026-12-11 03:59:15"
+        },
+        {
+            "title": "Pharmacovigilance in the Emerging EU Pharmaceutical Framework: Towards AI-Enabled Evidence Triangulation.",
+            "link": "https://www.semanticscholar.org/paper/602be2a45942f2f55c4aa397e4d73b9d104d81b6",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is about AI-enabled pharmacovigilance and evidence triangulation, not quantitative modelling of human executive function or model-ready EF data.",
+            "date_fetched": "2026-12-11 18:59:20"
+        },
+        {
+            "title": "Developmental Patterns of Growth in Executive Functions from Childhood to Adolescence: Associations with Child Sex and Family Socioeconomic Status.",
+            "link": "https://www.semanticscholar.org/paper/f45a305ffcdf2fbee199cfe45cb66be04a243110",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "The title indicates developmental analysis of executive-function performance and demographic associations, but there is no evidence of a formal cognitive model, model-based psychometrics, or reusable modelling dataset.",
+            "date_fetched": "2026-12-11 18:59:20"
+        },
+        {
+            "title": "Intermittent theta burst stimulation modulates working memory-related theta-gamma coupling in adolescents with ADHD.",
+            "link": "https://www.semanticscholar.org/paper/3359d7b87c0c323dde982234874a8553c1420f17",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Although it uses a working-memory task, the contribution is an ADHD neuromodulation and EEG theta-gamma coupling study using mixed-effects analyses rather than a quantitative behavioural model of EF.",
+            "date_fetched": "2026-12-11 18:59:20"
+        },
+        {
+            "title": "Enhanced Frontotemporal Connectivity During Anomalous Sentence Processing Is Associated with Lower Cognitive Performance in Cochlear Implant Users",
+            "link": "https://www.semanticscholar.org/paper/5c3a24a4eb437ca84b9ef2267b8b3fbe8daa3275",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This fNIRS connectivity study links sentence-processing connectivity to working-memory performance in cochlear implant users, but it lacks a behavioural EF model or model-ready EF assessment contribution.",
+            "date_fetched": "2026-12-11 18:59:20"
         }
     ]
 }
