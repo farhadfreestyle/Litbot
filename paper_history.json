@@ -14833,6 +14833,15 @@
             "filtered": true,
             "reason": "This fNIRS connectivity study links sentence-processing connectivity to working-memory performance in cochlear implant users, but it lacks a behavioural EF model or model-ready EF assessment contribution.",
             "date_fetched": "2026-12-11 18:59:20"
+        },
+        {
+            "title": "Associations between temperament dimensions, emotion regulation strategies, and perceived cognitive control and flexibility",
+            "link": "https://www.semanticscholar.org/paper/8b48d46c930788893810f5ea5ac375dab62bca3e",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Uses structural equation modeling of self-report temperament, emotion regulation, perceived cognitive control and flexibility, but lacks formal modelling of EF task behaviour or model-ready executive-function assessment data.",
+            "date_fetched": "2026-12-12 03:51:10"
         }
     ]
 }
