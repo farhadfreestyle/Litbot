@@ -1,0 +1,49 @@
+{
+    "papers": [
+        {
+            "title": "When Does Error Evidence Accumulation Start? Decoding Errors From Whole-Brain Activity Patterns Prior to Overt Responding in a Large-Scale EEG Study.",
+            "link": "https://www.semanticscholar.org/paper/73538b26f6a7eb24c1b6ff70bd4bdda4c9f5a06c",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This appears to be an EEG decoding study of error-related brain activity and evidence accumulation timing, but the title does not indicate a formal behavioural EF model or model-parameter analysis.",
+            "date_fetched": "2026-12-12 17:42:54"
+        },
+        {
+            "title": "Food-related attentional interference and eating disorder psychopathology in Indonesian young adults",
+            "link": "https://www.semanticscholar.org/paper/f77e6652aafa0e4a45da9bbfcfebe66634a374d7",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "The study uses emotional Stroop reaction time and accuracy as attentional-bias measures in a clinical psychopathology context, but it does not fit or test a quantitative cognitive model.",
+            "date_fetched": "2026-12-12 17:42:54"
+        },
+        {
+            "title": "Cerebellar activation, network dynamics, and verbal working memory performance across task loads",
+            "link": "https://www.semanticscholar.org/paper/5dee7e09ba656de72ace5e5d538eecac90ef18ad",
+            "relevance_score": 4,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Although it studies N-back working memory performance with fMRI and statistical prediction of accuracy, the modelling is hemodynamic/neural rather than a formal cognitive model of EF behaviour.",
+            "date_fetched": "2026-12-12 17:42:54"
+        },
+        {
+            "title": "Intentions penetrate perception: Intentions influence evidence accumulation for perception and interact with attention.",
+            "link": "https://www.semanticscholar.org/paper/4bd8842832430711ea2069f9ec23b26d06f68a83",
+            "relevance_score": 7,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "The title indicates a formal evidence-accumulation account of how intentions and attention affect perceptual decisions, which is relevant to computational modelling of attention/control though not necessarily a core EF task.",
+            "date_fetched": "2026-12-12 17:42:54"
+        },
+        {
+            "title": "Effects of individual differences in practice on the reliability and validity of 3-min \"squared\" cognitive tests.",
+            "link": "https://www.semanticscholar.org/paper/1b278063bebae550e3f06be61d224dec312c7c1b",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "The paper appears to assess practice effects, reliability, and validity of brief cognitive tests, which is potentially useful for EF assessment modelling, but the title gives no specific formal model or EF-task focus.",
+            "date_fetched": "2026-12-12 17:42:54"
+        }
+    ]
+}
