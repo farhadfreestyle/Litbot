@@ -14905,6 +14905,15 @@
             "filtered": true,
             "reason": "Although it uses Flanker and Go/NoGo tasks and discusses error evidence accumulation, the contribution is EEG decoding of neural correlates rather than a fitted quantitative behavioural model or model-ready EF assessment resource.",
             "date_fetched": "2026-12-14 02:15:52"
+        },
+        {
+            "title": "Psychometric properties of a dual-task sentence test for assessing auditory working memory",
+            "link": "https://www.semanticscholar.org/paper/1d3f7f054da2ebf7a907bfc20c5999b53955721a",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "This appears to assess psychometric properties of an auditory working-memory dual-task test, making it potentially useful for EF assessment or modelling despite not proposing a formal cognitive model.",
+            "date_fetched": "2026-12-14 18:29:22"
         }
     ]
 }
