@@ -1,3 +1,22 @@
 {
-    "papers": []
+    "papers": [
+        {
+            "title": "Active Scene Graphs in CORTEX: a probabilistic cognitive architecture designed around active inference",
+            "link": "https://arxiv.org/abs/2612.17694v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is an active-inference architecture for robot scene perception and planning, not a model of human executive-function behaviour or human EF assessment data.",
+            "date_fetched": "2026-12-14 02:15:52"
+        },
+        {
+            "title": "When Does Error Evidence Accumulation Start? Decoding Errors From Whole\u2010Brain Activity Patterns Prior to Overt Responding in a Large\u2010Scale EEG Study",
+            "link": "https://www.semanticscholar.org/paper/73538b26f6a7eb24c1b6ff70bd4bdda4c9f5a06c",
+            "relevance_score": 4,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Although it uses Flanker and Go/NoGo tasks and discusses error evidence accumulation, the contribution is EEG decoding of neural correlates rather than a fitted quantitative behavioural model or model-ready EF assessment resource.",
+            "date_fetched": "2026-12-14 02:15:52"
+        }
+    ]
 }
