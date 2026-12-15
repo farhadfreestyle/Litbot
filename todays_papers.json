@@ -8,6 +8,42 @@
             "filtered": false,
             "reason": "This appears to assess psychometric properties of an auditory working-memory dual-task test, making it potentially useful for EF assessment or modelling despite not proposing a formal cognitive model.",
             "date_fetched": "2026-12-14 18:29:22"
+        },
+        {
+            "title": "Language Involuntarily Colors Perception: Graded Semantic Influence on Color Judgments in Multimodal Large Language Models",
+            "link": "https://arxiv.org/abs/2612.22001v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Hard exclusion because it evaluates Stroop-like perceptual and control behavior in multimodal large language models rather than modelling human EF behaviour.",
+            "date_fetched": "2026-12-15 08:06:56"
+        },
+        {
+            "title": "Reservoir computing plays Super Mario World: a frozen echo state network trained by imitating a save-state planner",
+            "link": "https://arxiv.org/abs/2612.21265v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is an AI control and reservoir-computing paper about a game-playing agent, not a quantitative model of human executive function or model-ready human EF data.",
+            "date_fetched": "2026-12-15 08:06:56"
+        },
+        {
+            "title": "Echoes of Thought: Task Complexity, Inner Speech Analogs, and Prompt Design Shape LLMs' Response Behavior in the Two-Step Task.",
+            "link": "https://www.semanticscholar.org/paper/db403cc9195363edd5fe30fcad69df47d276e4f0",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Hard exclusion because the title indicates evaluation of LLM response behavior on a cognitive task, not modelling human EF.",
+            "date_fetched": "2026-12-15 08:06:56"
+        },
+        {
+            "title": "Abstract Supplement: Biomarkers.",
+            "link": "https://www.semanticscholar.org/paper/548d97ff2928b124ec6e9e35e33bf5813bcba35b",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "With only a generic biomarkers supplement title and no abstract, there is no evidence of quantitative human EF modelling or model-ready EF assessment data.",
+            "date_fetched": "2026-12-15 08:06:56"
         }
     ]
 }
