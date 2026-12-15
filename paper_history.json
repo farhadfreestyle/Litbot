@@ -14950,6 +14950,51 @@
             "filtered": true,
             "reason": "With only a generic biomarkers supplement title and no abstract, there is no evidence of quantitative human EF modelling or model-ready EF assessment data.",
             "date_fetched": "2026-12-15 08:06:56"
+        },
+        {
+            "title": "Psychometric Validation of a Korean Version of the Acceptance of Change Scale",
+            "link": "https://www.semanticscholar.org/paper/a65ba4fe834a2a3e3abec3ca12a1a99ca96d29c6",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a psychometric validation of an acceptance-of-change attitude scale with only a peripheral cognitive flexibility component and no executive-function task modelling or model-ready EF battery.",
+            "date_fetched": "2026-12-15 22:37:18"
+        },
+        {
+            "title": "Testing the free-energy principle through prediction of individual learning trajectories in zebrafish",
+            "link": "https://www.semanticscholar.org/paper/841971d5d394e06ee4ab88237ca78e12c1c9c98a",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Although the title suggests a formal free-energy-principle model of learning trajectories, it is an animal learning study rather than human executive-function behaviour or assessment, and the missing abstract warrants a conservative score.",
+            "date_fetched": "2026-12-15 22:37:18"
+        },
+        {
+            "title": "Psychometric validation of the emotional verbal learning test, German version (EVLT-G), in non-clinical and clinical samples.",
+            "link": "https://www.semanticscholar.org/paper/cbee3f12fbb6dabafd5f3dccb803dcf96d1d89ec",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This appears to validate a verbal learning and memory test rather than a standard executive-function task or computational model, and the missing abstract limits evidence of modelling relevance.",
+            "date_fetched": "2026-12-15 22:37:18"
+        },
+        {
+            "title": "Associations between Stroop attentional performance and EEG brain oscillations during human\u2013robot interaction",
+            "link": "https://www.semanticscholar.org/paper/2dcdb227d07de5b33a672512a18bb9a3d1cd0fe3",
+            "relevance_score": 4,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "The study links Stroop and EF battery performance to EEG beta-band activity, but it is a correlational neural study without a quantitative behavioural model or model-derived EF parameters.",
+            "date_fetched": "2026-12-15 22:37:18"
+        },
+        {
+            "title": "SITUATIONAL-FUNCTIONAL VARIATION AND INTRA-INTER-INDIVIDUAL DIFFERENCES IN EFL LEARNERS LINGUISTIC PERFORMANCE: A SOCIOLINGUISTIC-PSYCHOLINGUISTIC PERSPECTIVE",
+            "link": "https://www.semanticscholar.org/paper/43494e828abe17fc8c132cd6c199e3407de5d6ce",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a sociolinguistic and psycholinguistic study of EFL performance that mentions working memory but does not model executive-function task behaviour or provide a model-ready EF assessment resource.",
+            "date_fetched": "2026-12-15 22:37:18"
         }
     ]
 }
