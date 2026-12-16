@@ -26,6 +26,24 @@
             "filtered": false,
             "reason": "This computational phenotyping study trains speech-language classifiers and relates derived features to executive-function scores, making it partially useful for model-ready cognitive assessment despite lacking a formal EF model.",
             "date_fetched": "2026-12-16 13:57:21"
+        },
+        {
+            "title": "Decision-making in adolescents with problematic internet use: neurocognitive evidence and advances in intervention research",
+            "link": "https://www.semanticscholar.org/paper/bdba0507fd533096418f11a48594c611c7164df8",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a clinical narrative review of decision-making, neuroimaging and interventions in problematic internet use, with only a recommendation for future computational modelling and no formal behavioural model or model-ready EF dataset.",
+            "date_fetched": "2026-12-16 20:05:32"
+        },
+        {
+            "title": "Digital Twins of the Corticothalamic System in Children with Dyslexia: Simulation-Based Inference of Neurophysiological Parameters from Task EEG",
+            "link": "https://www.semanticscholar.org/paper/21266b6b157a878b75b45ae766c79c6db8d74ac9",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Although it fits a quantitative corticothalamic neural field model to EEG spectra during visual tasks including working memory, the model targets neurophysiological spectra rather than EF behaviour or cognitive task parameters.",
+            "date_fetched": "2026-12-16 20:05:32"
         }
     ]
 }
