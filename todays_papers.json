@@ -1,0 +1,22 @@
+{
+    "papers": [
+        {
+            "title": "Child executive function is associated with neurophysiological indicators of emotion regulation: Insights from frontal alpha asymmetry and respiratory sinus arrhythmia.",
+            "link": "https://www.semanticscholar.org/paper/a2b5d5c03799d2720cf529337c3084b0eebd9ce9",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This relates child EF scores to neurophysiological emotion-regulation measures using regression, but it does not fit or test a quantitative behavioural model of EF.",
+            "date_fetched": "2026-12-17 09:14:52"
+        },
+        {
+            "title": "Brain and Behavior Associations of Executive Functions: A Global OCD Study.",
+            "link": "https://www.semanticscholar.org/paper/64a882f511bd236f224f367ba362555e07e566f1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "From the title alone this appears to be a clinical brain-behaviour association study of EF in OCD, with no indication of formal cognitive modelling or model-ready EF task methods.",
+            "date_fetched": "2026-12-17 09:14:52"
+        }
+    ]
+}
