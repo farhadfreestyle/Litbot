@@ -15058,6 +15058,24 @@
             "filtered": true,
             "reason": "From the title alone this appears to be a clinical brain-behaviour association study of EF in OCD, with no indication of formal cognitive modelling or model-ready EF task methods.",
             "date_fetched": "2026-12-17 09:14:52"
+        },
+        {
+            "title": "Repetition Learning Depends on the Explicit Retrieval from Episodic Memory: Evidence from Electroencephalogram.",
+            "link": "https://www.semanticscholar.org/paper/0aca8199996df774a04911bd4fe27ecb04bfc7e9",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a working-memory-related EEG study of Hebb repetition learning and awareness, but it does not fit or test a formal quantitative behavioural model in the reported work.",
+            "date_fetched": "2026-12-19 08:53:58"
+        },
+        {
+            "title": "Unpacking differential item functioning in executive functioning performance using computational modeling",
+            "link": "https://www.semanticscholar.org/paper/78babf76f5619c1c0484d96e39175523c557db7a",
+            "relevance_score": 9,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "This directly applies Drift Diffusion Model parameters and moderated nonlinear factor analysis to executive-function tasks to explain differential item functioning and process-level assessment bias.",
+            "date_fetched": "2026-12-19 08:53:58"
         }
     ]
 }
