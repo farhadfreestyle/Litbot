@@ -17,6 +17,87 @@
             "filtered": false,
             "reason": "This directly applies Drift Diffusion Model parameters and moderated nonlinear factor analysis to executive-function tasks to explain differential item functioning and process-level assessment bias.",
             "date_fetched": "2026-12-19 08:53:58"
+        },
+        {
+            "title": "A Biologically Grounded Reinforcement Learning Model of Saccadic Visual Search Explaining Oculomotor Deficits in Parkinson\u2019s Disease",
+            "link": "https://www.semanticscholar.org/paper/ee09b4ebbd1fb4914a515eb52366869ab2b027f9",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "Builds and tests a reinforcement-learning cortico-basal-ganglia model of human saccadic visual search behavior, making it relevant to computational modelling of attention and control despite its clinical neuroscience framing.",
+            "date_fetched": "2026-12-19 15:38:52"
+        },
+        {
+            "title": "Directional Reward Prediction Error (RPE) Processing Across Distributed Cortical and Subcortical Networks Using the Effort-Expenditure for Rewards Task (EEFRT)",
+            "link": "https://www.semanticscholar.org/paper/afd4c5ce2ed6c1f9cb2bdf658b2614aff547ee93",
+            "relevance_score": 4,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Uses RPE regressors in intracranial EEG analyses, but the contribution is neural dynamics rather than a fitted quantitative model of EF behavior.",
+            "date_fetched": "2026-12-19 15:38:52"
+        },
+        {
+            "title": "A conceptual framework for knowledge-decoupled integration of cognitive models and large language models",
+            "link": "https://www.semanticscholar.org/paper/c49dbfab5371b54c1a6d6801928e417afbe98bdb",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Hard excluded because it concerns cognitive-model integration with large language models rather than modelling human EF task behavior.",
+            "date_fetched": "2026-12-19 15:38:52"
+        },
+        {
+            "title": "Brain Glycoproteome-Wide Analysis of Associations With Decline in Different Cognitive Abilities in Older Adults.",
+            "link": "https://www.semanticscholar.org/paper/88da6e3a85411a519717169fb126b4d7c61490ee",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Associates molecular brain markers with cognitive decline, including working memory, but provides no quantitative behavioural EF model or model-ready EF assessment contribution.",
+            "date_fetched": "2026-12-19 15:38:52"
+        },
+        {
+            "title": "Cognitive and Behavioral Mechanisms of Risk Anticipation: The Role of Virtual Reality in Enhancing Decision-Making Under Uncertainty: A Theoretical Approach",
+            "link": "https://www.semanticscholar.org/paper/f09b2d25ff26d9c6803b7dd84a14270363bdbc77",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a conceptual narrative review of VR training and risk anticipation with no implemented cognitive model, task dataset, or EF psychometric contribution.",
+            "date_fetched": "2026-12-19 15:38:52"
+        },
+        {
+            "title": "Examining reliable change on the Sway Medical System Sports+ Test Battery: implications for assessing the acute effects of sport-related concussion",
+            "link": "https://www.semanticscholar.org/paper/d39706e08e3451eb1f629fcfe114c37a8bacc673",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "Reports test\u2013retest reliability and reliable change estimates for cognitive modules including go/no-go impulse control and visual working memory, making it partially useful for EF assessment modelling.",
+            "date_fetched": "2026-12-19 15:38:52"
+        },
+        {
+            "title": "Controversies Regarding Intelligence as a Predictor of Academic Performance",
+            "link": "https://www.semanticscholar.org/paper/aa70eb9ba9d708d42160c758db9c027758bac5e0",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Reviews intelligence testing and academic prediction with only passing mention of working memory and no EF model, dataset, or psychometric modelling contribution.",
+            "date_fetched": "2026-12-19 15:38:52"
+        },
+        {
+            "title": "Network-Guided Identification of Hyperplastic Corticolimbic Circuits and Targeted Neuromodulation Strategies to Optimize Surgical and Psychiatric Outcomes in Treatment-Resistant Mood and Anxiety Disorders",
+            "link": "https://www.semanticscholar.org/paper/730a2c883c379b9bafea616b55e73af098fd69ea",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Uses network simulations to guide psychiatric neurosurgery and reports cognitive outcomes, but it is a clinical neuroimaging intervention study rather than a behavioural EF model.",
+            "date_fetched": "2026-12-19 15:38:52"
+        },
+        {
+            "title": "Brain and Behavior Associations of Executive Functions: A Global OCD Study",
+            "link": "https://www.semanticscholar.org/paper/64a882f511bd236f224f367ba362555e07e566f1",
+            "relevance_score": 4,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Large EF task and imaging study of planning and visuospatial working memory, but it analyzes neural correlates of task performance without a quantitative behavioural model.",
+            "date_fetched": "2026-12-19 15:38:52"
         }
     ]
 }
