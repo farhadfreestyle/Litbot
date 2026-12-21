@@ -53,6 +53,24 @@
             "filtered": true,
             "reason": "It relates movement behaviours and AD brain signatures to attention/inhibitory control and working memory, but uses regression associations rather than a quantitative behavioural EF model or model-ready task methodology.",
             "date_fetched": "2026-12-21 10:03:44"
+        },
+        {
+            "title": "Inter-Individual Differences in Combined Top-Down Influences on Visual Perception",
+            "link": "https://www.semanticscholar.org/paper/3ee80599509e00a254c22b94a557bca6f95b7ce1",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "Uses psychometric-model parameters and pupil measures to relate working-memory cueing and motivational modulation to visual perception, making it partially model-ready but not a core EF cognitive model.",
+            "date_fetched": "2026-12-21 20:00:31"
+        },
+        {
+            "title": "Belief over reward in human and AI competition",
+            "link": "https://www.semanticscholar.org/paper/bb68fb105aa3ab1754934a0c1b48a0dcba83ae31",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "With no abstract, the title indicates human-AI competition rather than quantitative modelling of human executive-function behaviour, and AI-system-focused work is excluded.",
+            "date_fetched": "2026-12-21 20:00:31"
         }
     ]
 }
