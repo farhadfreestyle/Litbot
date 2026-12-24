@@ -15445,6 +15445,15 @@
             "filtered": false,
             "reason": "It validates automated speech-derived cognitive and executive-function markers for clinical classification, providing potentially model-ready digital phenotyping measures but not a formal EF behavioural model.",
             "date_fetched": "2026-12-24 09:49:28"
+        },
+        {
+            "title": "Effects of distraction and interruption on auditory working memory across the adult lifespan",
+            "link": "https://www.semanticscholar.org/paper/0de7d31f93c3738c5dcc9f62ad0d3d59a26fb54f",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a behavioural auditory working memory ageing study with interference manipulations, but it does not fit or develop a quantitative cognitive model or provide a modelling-oriented EF dataset or assessment method.",
+            "date_fetched": "2026-12-24 17:29:41"
         }
     ]
 }
