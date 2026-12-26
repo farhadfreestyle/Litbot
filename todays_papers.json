@@ -1,0 +1,22 @@
+{
+    "papers": [
+        {
+            "title": "A physics-guided hierarchical residual learning framework for interpretable machining process modeling",
+            "link": "https://www.semanticscholar.org/paper/6074525de18e47d0988cc491517351da604072f9",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a physics-guided machine-learning framework for machining-process prediction and has no connection to human executive-function behaviour or cognitive modelling.",
+            "date_fetched": "2026-12-26 09:25:29"
+        },
+        {
+            "title": "Research on behavioral decision-making problems in autonomous vehicle vision occlusion scenarios",
+            "link": "https://www.semanticscholar.org/paper/15ac5e74af5eed50558f8c7da2d288209eb81b51",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Although it uses a decision-making model, the target is autonomous-vehicle behaviour rather than human executive function, so it is outside the scope and falls under AI-system work.",
+            "date_fetched": "2026-12-26 09:25:29"
+        }
+    ]
+}
