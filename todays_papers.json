@@ -17,6 +17,24 @@
             "filtered": true,
             "reason": "Although it uses a decision-making model, the target is autonomous-vehicle behaviour rather than human executive function, so it is outside the scope and falls under AI-system work.",
             "date_fetched": "2026-12-26 09:25:29"
+        },
+        {
+            "title": "The visuospatial integrated assessment (VISA) for cognitive monitoring in neurosurgery: development and validity.",
+            "link": "https://www.semanticscholar.org/paper/c02b736ca622c3fda285c714c7548f2d61d3d7fa",
+            "relevance_score": 4,
+            "matched_arc": "Arc 2",
+            "filtered": true,
+            "reason": "This is a clinical validation of a brief cognitive assessment including attention and cognitive control, but it does not fit or test a quantitative behavioural model and is only partially useful as model-ready EF assessment data.",
+            "date_fetched": "2026-12-26 16:43:04"
+        },
+        {
+            "title": "A, B, C and 1, 2, 3: Cognitive correlates of reading and mathematics performance in upper-elementary school",
+            "link": "https://www.semanticscholar.org/paper/f95e7724b34b3dbba2c3f15d6a39736d9994a21d",
+            "relevance_score": 5,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "The paper uses a latent factor multiple regression model including verbal working memory and attention measures, but the main target is reading and mathematics performance rather than EF structure or standard EF task modelling.",
+            "date_fetched": "2026-12-26 16:43:04"
         }
     ]
 }
