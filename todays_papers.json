@@ -1,3 +1,22 @@
 {
-    "papers": []
+    "papers": [
+        {
+            "title": "Executive Functions and the Acquisition of Mathematical Vocabulary in the First Language of Preschool Children With Autism Spectrum Disorder: Insights from Artificial Intelligence-Based Research",
+            "link": "https://www.semanticscholar.org/paper/13d2fa19057070e4b8f0ba2a37105c144ac563a0",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a narrative review about EF, autism, vocabulary, and possible computational methods, but it does not present or test a quantitative behavioural model or provide model-ready EF task data.",
+            "date_fetched": "2026-12-27 17:10:57"
+        },
+        {
+            "title": "CLINICAL MANIFESTATIONS (NEUROPSYCHOLOGY) Feasibility and Acceptability of a Cognitively Informative Eye-tracking Paradigm: Preliminary Evidence from a Swedish Memory Clinic",
+            "link": "https://www.semanticscholar.org/paper/d4f6160f42c159d4e4e177bb823530eef518c581",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "From the title this appears to be a clinical feasibility study of an eye-tracking paradigm in a memory clinic, with no indicated quantitative behavioural model or EF modelling contribution.",
+            "date_fetched": "2026-12-27 17:10:57"
+        }
+    ]
 }
