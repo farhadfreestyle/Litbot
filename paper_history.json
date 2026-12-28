@@ -15535,6 +15535,15 @@
             "filtered": true,
             "reason": "From the title this appears to be a clinical feasibility study of an eye-tracking paradigm in a memory clinic, with no indicated quantitative behavioural model or EF modelling contribution.",
             "date_fetched": "2026-12-27 17:10:57"
+        },
+        {
+            "title": "Discovery of indole-flanked pyrazolopyrimidines as novel protein arginine deiminase - 4 (PAD-4) inhibitors: In-silico design, synthesis, and biological evaluation.",
+            "link": "https://www.semanticscholar.org/paper/c0fe10e12c9bbe07a376669650e484704ff13c5c",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a molecular drug discovery and biological evaluation study of PAD-4 inhibitors with no human executive function behaviour, cognitive task data, or quantitative cognitive model.",
+            "date_fetched": "2026-12-28 10:50:34"
         }
     ]
 }

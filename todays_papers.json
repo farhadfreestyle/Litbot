@@ -1,0 +1,13 @@
+{
+    "papers": [
+        {
+            "title": "Discovery of indole-flanked pyrazolopyrimidines as novel protein arginine deiminase - 4 (PAD-4) inhibitors: In-silico design, synthesis, and biological evaluation.",
+            "link": "https://www.semanticscholar.org/paper/c0fe10e12c9bbe07a376669650e484704ff13c5c",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a molecular drug discovery and biological evaluation study of PAD-4 inhibitors with no human executive function behaviour, cognitive task data, or quantitative cognitive model.",
+            "date_fetched": "2026-12-28 10:50:34"
+        }
+    ]
+}
