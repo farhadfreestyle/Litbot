@@ -15562,6 +15562,15 @@
             "filtered": true,
             "reason": "This appears to use pupillometry and microsaccades as physiological indices of listening effort during speech recognition, but it does not present a quantitative behavioural model or model-ready EF assessment contribution.",
             "date_fetched": "2026-12-30 10:17:06"
+        },
+        {
+            "title": "Enhanced outcome-driven bias is a cross-species computational phenotype of autism",
+            "link": "https://www.semanticscholar.org/paper/de442eaee61fe421e0e0accc5be1c931cbf50701",
+            "relevance_score": 6,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "The title suggests a computational behavioural phenotype involving outcome-driven bias, potentially model-derived, but its EF relevance is indirect and the missing abstract plus cross-species autism focus warrant a conservative score.",
+            "date_fetched": "2026-12-30 22:35:07"
         }
     ]
 }
