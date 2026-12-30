@@ -15553,6 +15553,15 @@
             "filtered": false,
             "reason": "This introduces a quantitative meta-learned model of individual human risky choice, but the task domain is decision-making under risk rather than standard executive-function tasks such as inhibition, working memory, or task switching.",
             "date_fetched": "2026-12-29 10:25:26"
+        },
+        {
+            "title": "Pupil size and microsaccade inhibition index listening effort during single-word recognition in noise",
+            "link": "https://www.semanticscholar.org/paper/7c8420f970192571df00ece4cc9def4b79d8be65",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This appears to use pupillometry and microsaccades as physiological indices of listening effort during speech recognition, but it does not present a quantitative behavioural model or model-ready EF assessment contribution.",
+            "date_fetched": "2026-12-30 10:17:06"
         }
     ]
 }
