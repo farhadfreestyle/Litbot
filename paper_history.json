@@ -15580,6 +15580,24 @@
             "filtered": true,
             "reason": "This appears to be a clinical cochlear implant outcomes paper invoking executive function, but it provides no evident formal behavioural model or model-ready EF assessment contribution from the available information.",
             "date_fetched": "2026-12-31 10:10:34"
+        },
+        {
+            "title": "Not bits but steps: How entropy shapes typing times",
+            "link": "https://www.semanticscholar.org/paper/c4b4f250bc26c962c5d5db4d06d987668627ef19",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "The title suggests a quantitative account of typing-time behaviour using entropy, but it is not about executive function tasks or EF structure and provides no clear EF modelling relevance from the available abstract.",
+            "date_fetched": "2026-12-31 18:18:48"
+        },
+        {
+            "title": "Cognitive and neurophysiological correlates of foreign-language vocabulary learning ability: a systematic review and multi-level framework",
+            "link": "https://www.semanticscholar.org/paper/f573ccd92ee432eaf3d297c6180457c9dd94ee1d",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a systematic review of vocabulary learning correlates with only limited mention of working memory, attention, and computational prediction, not a formal model or model-ready EF dataset.",
+            "date_fetched": "2026-12-31 18:18:48"
         }
     ]
 }
