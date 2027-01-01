@@ -1,0 +1,778 @@
+{
+    "papers": [
+        {
+            "title": "Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning",
+            "link": "https://arxiv.org/abs/2612.49355v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is an active-inference-inspired neuromorphic control system for robotic simulation rather than a quantitative model of human executive-function behavior.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "GLANCE-LT: Human Planning-Aware Modelling for Long-Term Pedestrian Crossing Prediction",
+            "link": "https://arxiv.org/abs/2611.37512v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Despite using the language of human planning, it is an autonomous-driving vision-language prediction system and not a cognitive model of human EF data.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Bayesian transfer for offline Q-learning with multi-task Gaussian processes",
+            "link": "https://arxiv.org/abs/2611.10965v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It develops a Bayesian reinforcement-learning method with an application to human decision-making data, but the link to core EF tasks is indirect.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Pixels over Symbols: Sensory Realism Improves Behavioral Alignment in Models of Cognition",
+            "link": "https://arxiv.org/abs/2611.10565v1",
+            "relevance_score": 7,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It compares computational neural-network models against human behavior across visual working-memory decision tasks, making it relevant though not centered on standard EF parameter estimation.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "What Is the Role for Humans in Creative Writing? Creativity and Diversity in Human-AI Collaboration",
+            "link": "https://arxiv.org/abs/2610.37916v2",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This studies human-AI creative-writing collaboration and does not model human executive-function behavior.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "The geometry of cognition: from neural populations to neurotechnology",
+            "link": "https://arxiv.org/abs/2610.36541v1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a broad review of neural population dynamics rather than a behavioral EF modelling or model-ready assessment paper.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "A latent control model for realistic rodent motion",
+            "link": "https://arxiv.org/abs/2610.27279v2",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is an embodied rodent/AI control model and not a model of human executive-function behavior.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Cross-Centaur: Modeling Individual Decision-Making Across Psychological Tasks with Language Models",
+            "link": "https://arxiv.org/abs/2610.23157v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It models individual human decisions across psychological tasks using trial-level data, but the tasks are mainly bandit, tradeoff, structure, and social decisions rather than core EF paradigms.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Calibrating LLM Explanations to Human Decisions with Reinforcement Learning",
+            "link": "https://arxiv.org/abs/2610.17306v5",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "The focus is optimizing LLM explanations for users, not modelling human executive-function mechanisms or assessment data.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Belief-Based Maximum Occupancy Principle and Active Inference",
+            "link": "https://arxiv.org/abs/2609.39342v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It compares artificial active-inference-style agents in minimal environments without fitting or testing human EF behavior.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "A neural network that maintains and retrieves memories based on context",
+            "link": "https://arxiv.org/abs/2609.37791v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It proposes a computational RNN mechanism for context-modulated working and episodic memory and relates it to human fMRI, but it is not a behavioral EF task model.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Socio-cognitive models in a patch foraging setting: a case study for model selection and parameter identifiability methods",
+            "link": "https://arxiv.org/abs/2609.36231v1",
+            "relevance_score": 6,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It uses an augmented collective drift-diffusion model with Bayesian model selection and identifiability analyses, though the patch-foraging group task is only indirectly related to EF.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Revisit to Segment: Working Memory Distillation for Reasoning Segmentation",
+            "link": "https://arxiv.org/abs/2609.34863v3",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a multimodal LLM image-segmentation method using machine working memory, which is a hard-excluded AI-system memory use.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Oscillatory Phase Coding Emerges in Adaptive RNNs for Flexible Working Memory",
+            "link": "https://arxiv.org/abs/2611.06932v2",
+            "relevance_score": 7,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It develops and analyzes recurrent-network models for sequence working-memory tasks, although it does not appear to fit individual human behavioral data.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Evolution of fairness in multi-objective reinforcement learning framework",
+            "link": "https://arxiv.org/abs/2609.34114v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It proposes a reinforcement-learning model of human social decision behavior in ultimatum games, but the connection to EF is indirect.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Towards full-stack functionalist theories of consciousness: Identifying the functional profile",
+            "link": "https://arxiv.org/abs/2609.33366v3",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a theoretical review of consciousness and awareness with only a loose relation to attentional control and no concrete EF behavioral model.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Policy Complexity, Reaction Time, and Bounded Rationality in Reinforcement Learning",
+            "link": "https://arxiv.org/abs/2609.28737v1",
+            "relevance_score": 6,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It presents a bounded-rational reinforcement-learning model that predicts choices and reaction times under information-processing constraints, but it is not tied to standard EF tasks.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Eliciting ESG Preferences for Reinforcement Learning-Based Portfolio Optimization",
+            "link": "https://arxiv.org/abs/2609.02677v2",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is an RL portfolio-optimization and preference-elicitation system, not a model of human EF behavior.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "PhoenixNest-Video: Evidence-Grounded Multimodal Agent Framework for Automated Video Interview Assessment",
+            "link": "https://arxiv.org/abs/2609.02231v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is an AI video-interview scoring framework and not a cognitive model or model-ready EF assessment contribution.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Emotional Preferences as Goal-Priority Regulation",
+            "link": "https://arxiv.org/abs/2608.27072v1",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It proposes a reinforcement-learning architecture for artificial agents' goal-priority regulation with no direct human EF task modelling.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "EviGraph: Towards Verifiable Evidence Construction for Information-Seeking Agents",
+            "link": "https://arxiv.org/abs/2608.24667v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is an information-seeking LLM agent with external working memory, which concerns AI-system reasoning rather than human EF.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Towards Faithful Simulation of Human Shopping Behavior",
+            "link": "https://arxiv.org/abs/2608.20707v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Although it simulates user shopping behavior, the contribution is an LLM/VLM e-commerce agent and not a human EF cognitive model.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "LoongReflect: Boosting Long-Horizon Reflection in Search Agents via Global Perspective Distillation",
+            "link": "https://arxiv.org/abs/2608.11967v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is an LLM search-agent training method involving machine reflection and working memory, a hard-excluded AI-system topic.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "DHRCL:Training Code LLMs with Dense Hierarchical Rewards and Curriculum Learning",
+            "link": "https://arxiv.org/abs/2607.26457v3",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is reinforcement learning for code-generating LLMs and is unrelated to human executive-function modelling.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Beyond the Post Hoc User Study: Modeling Visual Decision-Making with Active Inference",
+            "link": "https://arxiv.org/abs/2607.25131v1",
+            "relevance_score": 7,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It implements an active-inference model of human chart-reading behavior with attention, uncertainty, memory, and bias parameters, though the task is peripheral to classic EF.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Adaptive Multi-Horizon Reinforcement Learning",
+            "link": "https://arxiv.org/abs/2607.20656v3",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It is a reinforcement-learning algorithm for artificial agents with biological inspiration but no human EF behavioral modelling.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Circuit Claims Depend on What Is Extracted and How It Is Compared",
+            "link": "https://arxiv.org/abs/2607.18921v3",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This analyzes circuits inside transformer models and is hard-excluded as reasoning within AI systems.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "DocAtlas: Long-Document Understanding as Mutable-State Interaction",
+            "link": "https://arxiv.org/abs/2608.07527v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a long-document VLM/agent system using active working memory, which concerns AI-system memory rather than human EF.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Latent Memory Palace: Reasoning for Control as Autoregressive Variational Inference",
+            "link": "https://arxiv.org/abs/2607.08724v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a variational-inference control-policy method for artificial agents and not a model of human executive function.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Using Cognitive Models to Improve Language Model Simulation of Human Persuasion Games",
+            "link": "https://arxiv.org/abs/2606.17657v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It uses explicit mathematical cognitive models of human belief updating in persuasion games, but the application is strategic decision-making rather than EF.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Organize then Retrieve: Hierarchical Memory Navigation for Efficient Agents",
+            "link": "https://arxiv.org/abs/2606.11680v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is an LLM-agent memory mechanism and is hard-excluded as machine working memory/context management.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Noisy memory encoding explains negative polarity illusions",
+            "link": "https://arxiv.org/abs/2606.04340v1",
+            "relevance_score": 6,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It tests a resource-rational noisy-memory model of sentence processing, relevant to working-memory limits but outside standard EF tasks.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "SaliMory: Orchestrating Cognitive Memory for Conversational Agents",
+            "link": "https://arxiv.org/abs/2606.04120v3",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a conversational-agent memory system and is hard-excluded because working memory refers to an AI system's internal state.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Harness-1: Reinforcement Learning for Search Agents with State-Externalizing Harnesses",
+            "link": "https://arxiv.org/abs/2606.02373v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is reinforcement learning for AI search agents with externalized machine working memory, not human EF modelling.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Neural Bayesian Sequential Routing",
+            "link": "https://arxiv.org/abs/2605.26147v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Despite evidence-accumulation terminology, this is an interpretable AI routing framework rather than a human cognitive model.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Neuro-Inspired Inverse Learning for Planning and Control",
+            "link": "https://arxiv.org/abs/2605.24152v2",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a neuro-inspired embodied-AI planning and control algorithm, not a fitted model of human planning behavior.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Understanding Goal Generalisation in Sequential Reinforcement Learning",
+            "link": "https://arxiv.org/abs/2605.23565v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It studies out-of-distribution behavior of reinforcement-learning agents rather than human cognition or EF assessment.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Agentic Trading: When LLM Agents Meet Financial Markets",
+            "link": "https://arxiv.org/abs/2605.19337v2",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a survey of LLM trading agents and has no human EF modelling relevance.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Quantifying Potential Observation Missingness in Inverse Reinforcement Learning",
+            "link": "https://arxiv.org/abs/2605.12831v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It advances inverse reinforcement learning for real-world behavioral datasets with missing observations, but the connection to executive-function tasks is indirect.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "A Cognitively Grounded Bayesian Framework for Misinformation Susceptibility",
+            "link": "https://arxiv.org/abs/2605.09483v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It proposes a bounded Bayesian listener model with working-memory and information-bottleneck parameters, but applies it to misinformation susceptibility rather than EF tasks.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Bias by Necessity: Impossibility Theorems for Sequential Processing with Convergent AI and Human Validation",
+            "link": "https://arxiv.org/abs/2605.08716v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Because it centrally evaluates bias in LLMs and autoregressive AI systems, it falls under the hard exclusion despite including human validation.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "The Context Gathering Decision Process: A POMDP Framework for Agentic Search",
+            "link": "https://arxiv.org/abs/2605.07042v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This POMDP is for LLM agentic search and context management, which is a hard-excluded AI-system memory topic.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Extracting Search Trees from LLM Reasoning Traces Reveals Myopic Planning",
+            "link": "https://arxiv.org/abs/2605.06840v6",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This characterizes planning in LLM reasoning traces, a hard-excluded evaluation of AI cognitive abilities, even though it compares with humans.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Uneven Evolution of Cognition Across Generations of Generative AI Models",
+            "link": "https://arxiv.org/abs/2605.06815v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This psychometrically evaluates cognitive abilities of generative AI models and is therefore hard-excluded.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "CoAX: Cognitive-Oriented Attribution eXplanation User Model of Human Understanding of AI Explanations",
+            "link": "https://arxiv.org/abs/2604.27354v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It implements cognitive models of human reasoning strategies when interpreting AI explanations, but this is only indirectly related to EF.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Escaping the Context Bottleneck: Active Context Curation for LLM Agents via Reinforcement Learning",
+            "link": "https://arxiv.org/abs/2604.11462v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is reinforcement learning for LLM context and working-memory management, a hard-excluded machine-memory topic.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Behavior-Constrained Reinforcement Learning with Receding-Horizon Credit Assignment for High-Performance Control",
+            "link": "https://arxiv.org/abs/2604.03023v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It learns control policies constrained by professional driver behavior and can act as a surrogate model of human decisions, but it is not an EF task model.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Box Maze: A Process-Control Architecture for Reliable LLM Reasoning",
+            "link": "https://arxiv.org/abs/2603.19182v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a conceptual architecture for controlling LLM reasoning and is hard-excluded as an AI-system reasoning paper.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Are they human? Detecting large language models by probing human memory constraints",
+            "link": "https://arxiv.org/abs/2604.00016v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It uses working-memory tasks to distinguish LLMs from humans, so it is hard-excluded as evaluation of AI models' cognitive abilities.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "A Saccade-inspired Approach to Image Classification using Vision Transformer Attention Maps",
+            "link": "https://arxiv.org/abs/2603.09613v2",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a biologically inspired image-classification method using transformer attention maps, not human EF modelling.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "ImageEdit-R1: Boosting Multi-Agent Image Editing via Reinforcement Learning",
+            "link": "https://arxiv.org/abs/2603.08059v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a reinforcement-learning framework for image editing and falls under the hard exclusion for image generation/editing systems.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Boosting deep Reinforcement Learning using pretraining with Logical Options",
+            "link": "https://arxiv.org/abs/2603.06565v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a hybrid reinforcement-learning method for artificial agents and does not model human EF behavior.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Cognitive Dark Matter: Measuring What AI Misses",
+            "link": "https://arxiv.org/abs/2603.03414v2",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "The paper is about evaluating and training AI systems on cognitive capabilities, which is hard-excluded.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Behavioral Outcomes of Human Cognitive Security within an Integrative Modeling Framework",
+            "link": "https://arxiv.org/abs/2603.01355v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It proposes an integrative Bayesian and affect-modulated decision-valuation model of human responses to information threats, but the EF connection is indirect.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "2-Step Agent: How a Bayesian Decision Maker Learns from AI-Decision Support",
+            "link": "https://arxiv.org/abs/2602.21889v4",
+            "relevance_score": 5,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It provides a formal Bayesian model of how human decision makers learn from ML decision support, but it is not focused on executive-function tasks.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Dynamic Long Context Reasoning over Compressed Memory via End-to-End Reinforcement Learning",
+            "link": "https://arxiv.org/abs/2602.08382v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a long-context LLM memory and reasoning architecture, which is hard-excluded as machine memory/context handling.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Meta-Cognitive Reinforcement Learning with Self-Doubt and Recovery",
+            "link": "https://arxiv.org/abs/2601.20193v2",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It is a robustness method for artificial reinforcement-learning agents rather than a human metacognition or EF model.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Benchmarking Learning-Based Formula 1 Race Strategies",
+            "link": "https://arxiv.org/abs/2512.21570v2",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This optimizes race strategy with mathematical programming and reinforcement learning and does not model human executive function.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Active Sensing Shapes Real-World Decision-Making through Dynamic Evidence Accumulation",
+            "link": "https://arxiv.org/abs/2601.04214v1",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It generalizes evidence-accumulation modelling to real-world human driving decisions and links active sensing and eye movements to latent belief accumulation.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Involuntary and voluntary attention to competing working memory representations via peripheral retro-cues",
+            "link": "https://www.semanticscholar.org/paper/c94184d3214a618b4aa1ffcb176814347a640de5",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It uses hierarchical drift-diffusion modelling to dissociate evidence accumulation and non-decision processes in a working-memory attention task.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Maternal alcohol self-report and meconium ethyl glucuronide differ in their associations with offspring digit ratio (2D:4D) versus three other outcomes: A preregistered FRAMES/FRANCES reanalysis",
+            "link": "https://www.semanticscholar.org/paper/22b78267606b6243012f684c16e8329b00a9cb1e",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a prenatal alcohol exposure clinical reanalysis with IQ and ERP outcomes, not an EF behavioral model or assessment contribution.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Modeling individual differences in working memory: Subject-level parameter recovery within the Memory Measurement Model framework (M3)",
+            "link": "https://www.semanticscholar.org/paper/0b6b9f815dae00167560c35ca6f0052e78291028",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "From the title, it directly concerns parameter recovery for a quantitative working-memory measurement model at the subject level.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Traceable Construction Scheduling from BIM/IFC: An Interactive Operational Model",
+            "link": "https://www.semanticscholar.org/paper/33107ee7da1b023682a5ae77d927934ac47c6b20",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is an operational model for construction scheduling and has no connection to human executive-function modelling.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "The mediation of anxiety symptoms in the association between seizure frequency and inhibitory control in temporal lobe epilepsy",
+            "link": "https://www.semanticscholar.org/paper/f4ed5a10039e7a1978a57ed673a31d989d0150b2",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It analyzes clinical Go/Nogo accuracy and anxiety mediation in epilepsy but lacks a quantitative cognitive model of inhibitory control.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Inverse Reinforcement Learning with State-Dependent Foresight for Human Decision-Making",
+            "link": "https://www.semanticscholar.org/paper/45238acc13ec75bc1e9475a2d7b043c088b3e576",
+            "relevance_score": 7,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It introduces an inverse-reinforcement-learning model with state-dependent bounded planning depth for human naturalistic decision trajectories and model-derived individual markers.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "When AI Agrees Too Much: Causes, Risks, and Mitigation Strategies for Sycophancy in Large Language Models",
+            "link": "https://www.semanticscholar.org/paper/e45346d4d51631872b558b2773eac03764681931",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a review of sycophancy in LLMs and is hard-excluded as an AI-system behavior topic.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Cognitive Load modulates the exploration-exploitation trade-off Through Reconfiguration of an IPS-Centered Decision Network",
+            "link": "https://www.semanticscholar.org/paper/f80702b784472b4f0ab3878bdd0e18c6730a2596",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Judging from the title, it appears to be an EF-relevant neural-network study of cognitive load and exploration-exploitation without a specified quantitative behavioral model.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Stability and flexibility in the Wisconsin Card Sorting Task emerge from goal-directed inference and planning under the free-energy principle",
+            "link": "https://www.semanticscholar.org/paper/66ca8a43307c97e5beef436a3ee27e1939636e74",
+            "relevance_score": 9,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It presents a free-energy-principle hierarchical recurrent model of learning, inference, planning, stability, and switching in the Wisconsin Card Sorting Task, a standard EF paradigm.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Layered abstraction in emblematic gesture processing: evidence from a multilevel priming paradigm and drift-diffusion model.",
+            "link": "https://www.semanticscholar.org/paper/ec82c05387561f026ea9d62b98c18f8dc1d51523",
+            "relevance_score": 6,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It applies hierarchical drift-diffusion modelling to conflict and evidence accumulation in gesture comprehension, but the task is peripheral to executive function.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "A Latent Variable Perspective on EEG Measures of Attentional Control",
+            "link": "https://www.semanticscholar.org/paper/a65957aee7b0262984a5a5e62c6ca728ba31bb11",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It uses latent-variable and structural-equation modelling to test the construct validity of behavioral and EEG measures across attentional-control tasks.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Sleep-related threat processing in chronic insomnia: A psychosomatic framework for hyperarousal, learning, and treatment",
+            "link": "https://www.semanticscholar.org/paper/6285c48de10592467dfd9d1fb061bbde9196bddc",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a conceptual clinical review of insomnia mechanisms and treatment with no quantitative EF behavioral model.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Females with Epilepsy Show Menstrual Cycle-linked Alterations in Sensory Induced Plasticity.",
+            "link": "https://www.semanticscholar.org/paper/39d0bb267138986f7a4edb39908b7850cbc5b44c",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "Although it uses generative modelling of thalamocortical circuits, the study concerns sensory plasticity in epilepsy rather than EF behavior or assessment.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Characterising semantic prioritisation in visual working memory",
+            "link": "https://www.semanticscholar.org/paper/0662b2985e154e32a58e07474fd8d581367be8e6",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "It uses drift-diffusion modelling to decompose evidence accumulation and other decision processes in visual working-memory prioritization.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "ASR-Agnostic Multimodal Spectrotemporal Modeling for Early Dementia Detection",
+            "link": "https://arxiv.org/abs/2606.30646v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "It develops speech-based digital biomarkers for cognitive assessment, but it is clinical dementia classification rather than formal EF task modelling.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "The Richest Paradigm You're Not Using: Commercial Videogames at the Intersection of Human-Computer Interaction and Cognitive Science",
+            "link": "https://arxiv.org/abs/2603.09753v1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a perspective on videogames as cognitive research environments and does not provide a model, dataset, or validated EF assessment battery.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Your Eyes Controlled the Game: Real-Time Cognitive Training Adaptation based on Eye-Tracking and Physiological Data in Virtual Reality",
+            "link": "https://arxiv.org/abs/2512.17882v3",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is an adaptive VR cognitive-training intervention using physiological classification rather than a quantitative EF behavioral model.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Quantifying the Effects of Word Length, Frequency, and Predictability on Dyslexia",
+            "link": "https://arxiv.org/abs/2510.24647v1",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It models eye-tracking reading costs in dyslexia with only an indirect link to working-memory demands and no EF task model.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "EEG-Based Cognitive Load Classification During Landmark-Based VR Navigation",
+            "link": "https://arxiv.org/abs/2509.14056v1",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It classifies cognitive load from EEG during navigation but does not fit a cognitive model of EF behavior.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Immersive Virtual Reality Assessments of Working Memory and Psychomotor Skills: A Comparison between Immersive and Non-Immersive Assessments",
+            "link": "https://arxiv.org/abs/2503.06333v2",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "It evaluates convergent validity and usability of VR-based working-memory and reaction-time assessments, making it useful for EF assessment though not model-based.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Interactive Virtual Games: Winners for Deep Cognitive Assessment",
+            "link": "https://arxiv.org/abs/2502.10290v3",
+            "relevance_score": 8,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "It presents reliable game-based assessments of rule shifting, inhibition, working memory, and processing speed with rich behavioral and gaze trajectories suitable for modelling.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Mazed and Confused: A Dataset of Cybersickness, Working Memory, Mental Load, Physical Load, and Attention During a Real Walking Task in VR",
+            "link": "https://arxiv.org/abs/2409.06898v1",
+            "relevance_score": 7,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "It provides an open VR dataset with working-memory, attention, eye-tracking, physiological, and cognitive-load measures that could support computational modelling.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Pathformer3D: A 3D Scanpath Transformer for 360\u00b0 Images",
+            "link": "https://arxiv.org/abs/2407.10563v1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "It is a transformer model for scanpath prediction in panoramic images and does not address EF behavior or model-ready EF assessment.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Acute vs. Chronic Stress: Review on the Psychological and Neurological Effects Stress Can Have on Athletic Performance",
+            "link": "https://www.semanticscholar.org/paper/4409014e991390c3305facff52e9d0dfb105eb3e",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a narrative review of stress and athletic performance with no quantitative EF modelling angle.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Spatiality, quasi-spatiality and the recursive architecture of intellectual activity: Clinical-psychopathological and attentional hypotheses on individual differences and a critical review of cognitive sex differences",
+            "link": "https://www.semanticscholar.org/paper/3ebc6d4dec362f0052100574fc67fb6a7d6c0443",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This theoretical essay and narrative review proposes broad cognitive hypotheses but no formal EF model or usable modelling dataset.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Examining reliable change on the Sway Medical System Sports+ Test Battery: implications for assessing the acute effects of sport-related concussion.",
+            "link": "https://www.semanticscholar.org/paper/d39706e08e3451eb1f629fcfe114c37a8bacc673",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "It reports test-retest reliability and reliable-change estimates for cognitive tests including go/no-go impulse control and visual working memory, useful for EF assessment.",
+            "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Searching across working memory and perception",
+            "link": "https://www.semanticscholar.org/paper/fb13b60d5672b4a2257926784a91935128c15282",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "filtered": false,
+            "reason": "It provides behavioral, eye-tracking, and neural data from a task combining perceptual and working-memory search, but lacks a formal cognitive model.",
+            "date_fetched": "2027-01-01 10:40:50"
+        }
+    ]
+}
