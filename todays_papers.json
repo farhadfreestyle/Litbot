@@ -8,6 +8,33 @@
             "filtered": true,
             "reason": "This eye-tracking study uses a visuospatial N-back working-memory task and relates gaze metrics to task performance, offering potentially model-ready EF assessment data, but it lacks a formal cognitive model or model-derived parameters and is primarily clinical biomarker work.",
             "date_fetched": "2027-01-02 09:53:58"
+        },
+        {
+            "title": "Human memory phenomena emerge in task-trained models",
+            "link": "https://www.semanticscholar.org/paper/e7b3f2b839625a73103125d2aecc1c0e298a124d",
+            "relevance_score": 7,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "Builds task-trained computational models with recurrent working memory and episodic memory to explain human memory-task phenomena, relevant to cognitive modelling though not focused on standard EF tasks.",
+            "date_fetched": "2027-01-02 17:12:24"
+        },
+        {
+            "title": "A Split GFP Rheostat reveals the effect of codon order on protein yield and expression burden",
+            "link": "https://www.semanticscholar.org/paper/bf42115bd9a19bc99192b1f803e0d449ab73f469",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "filtered": true,
+            "reason": "This is a molecular biology and protein-expression modelling paper with no human cognition, EF behaviour, or model-ready EF data.",
+            "date_fetched": "2027-01-02 17:12:24"
+        },
+        {
+            "title": "Self in Apathy: Loss of Agency Reduces Effort-Based Motivation by Lowering the Value of Actions",
+            "link": "https://www.semanticscholar.org/paper/33bed0660abc4bb799c6638b06ab205377cb937a",
+            "relevance_score": 6,
+            "matched_arc": "Arc 1",
+            "filtered": false,
+            "reason": "Uses value-based and evidence-accumulation modelling of effort-based decisions to quantify agency-related motivational changes, but the link to core EF tasks is indirect.",
+            "date_fetched": "2027-01-02 17:12:24"
         }
     ]
 }
