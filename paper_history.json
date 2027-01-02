@@ -3167,6 +3167,15 @@
             "filtered": false,
             "reason": "It provides behavioral, eye-tracking, and neural data from a task combining perceptual and working-memory search, but lacks a formal cognitive model.",
             "date_fetched": "2027-01-01 10:40:50"
+        },
+        {
+            "title": "Eye Tracking During Visuospatial N\u2010Back Differentiates Parkinson\u2019s Disease Patients With and Without Cognitive Impairment",
+            "link": "https://www.semanticscholar.org/paper/fd8c3140d2f93898d9520a5cdfcbc6c748d48370",
+            "relevance_score": 4,
+            "matched_arc": "Arc 2",
+            "filtered": true,
+            "reason": "This eye-tracking study uses a visuospatial N-back working-memory task and relates gaze metrics to task performance, offering potentially model-ready EF assessment data, but it lacks a formal cognitive model or model-derived parameters and is primarily clinical biomarker work.",
+            "date_fetched": "2027-01-02 09:53:58"
         }
     ]
 }
